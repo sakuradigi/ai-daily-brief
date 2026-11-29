@@ -1,6 +1,14 @@
 {
- "latest": "2026-11-28",
+ "latest": "2026-11-30",
  "reports": [
+  {
+   "date": "2026-11-30",
+   "type": "weekly",
+   "summary": {
+    "zh": "Anthropic密碼分析突破；惡意GGUF現形；模型被疑消極怠工",
+    "en": "Anthropic cryptanalysis buzz, malware in GGUF, and model sabotage debate."
+   }
+  },
   {
    "date": "2026-11-28",
    "type": "daily",
