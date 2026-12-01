@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-02",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Amazon 推出首款開源權重模型 Ergo，主打保護企業資料隱私",
+      "en": "Amazon unveils its first open-weight model Ergo to protect enterprise data privacy"
+     },
+     "detail": {
+      "zh": "AWS 推出內部研發的開源權重模型 Ergo，旨在提供低延遲、高成本效益的推理能力。此舉讓不想把提示詞與機敏資料交給閉源廠商的企業有了全新選擇，主打在可控基礎架構下本地部署。",
+      "en": "AWS released its internally developed open-weight AI model Ergo, engineered for high throughput and cost-effective inference. It provides enterprises reluctant to share prompts and proprietary data with closed-source API vendors a self-hosted alternative."
+     },
+     "source": "https://www.aboutamazon.com/amazon-ergo",
+     "tags": [
+      "Amazon",
+      "OpenSource",
+      "LLM",
+      "AWS"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Anthropic 格子密碼學研究引爆恐慌，專家評估：演算法距離破解現有加密仍遙遠",
+      "en": "Anthropic lattice cryptography research sparks concern; expert reviews deem immediate threats low"
+     },
+     "detail": {
+      "zh": "先前傳出 Anthropic 內部 AI 破解現代加密標準引發社群恐慌，隨後 Cryptography Incident Review Group (CIRG) 與資安學者發布評估報告，指出該新演算法雖然深具理論價值，但在現實場景極不切實際，尚未動搖現行主流的加密架構。",
+      "en": "Rumors suggesting Anthropic's frontier AI cracked standard encryption triggered broad anxiety until the Cryptography Incident Review Group (CIRG) and researchers clarified the findings. While mathematically significant, the algorithm remains highly impractical in real-world attacks and poses no immediate threat to current standards."
+     },
+     "source": "https://cirg.org/statements/1/",
+     "tags": [
+      "Anthropic",
+      "Security",
+      "Cryptography",
+      "Research"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Astral 正式釋出 Python 高速型別檢查器 ty 1.0，已被 OpenAI 大規模採用",
+      "en": "Astral releases ty 1.0, the blazingly fast Python type checker now running across OpenAI"
+     },
+     "detail": {
+      "zh": "由 Ruff 開發團隊 Astral 打造的 Python 型別檢查工具 ty 正式發布 1.0 穩定版並推薦用於生產環境。OpenAI 內部已將其作為數百萬行關鍵 Python 代碼的預設檢查工具，實測帶來中位數 24 倍的速度提升並降低 73% 記憶體占用。",
+      "en": "Astral has marked ty 1.0 ready for production use. It is now the default type checker across millions of lines of mission-critical Python at OpenAI, yielding a median 24x speedup and a 73% reduction in peak memory consumption compared to prior tooling."
+     },
+     "source": "https://simonwillison.net/2026/Dec/1/ty/",
+     "tags": [
+      "Python",
+      "Astral",
+      "OpenAI",
+      "DevTools"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Cloudflare 正式開源 Clairic 與 Clairic-flash 權重模型",
+      "en": "Cloudflare releases open weights for Clairic and Clairic-flash"
+     },
+     "detail": {
+      "zh": "Cloudflare 宣布開源其開發的 Clairic 與 Clairic-flash 模型權重。這為邊緣計算及輕量化部署開發者提供了新的開源模型選項，能直接結合分散式工作負載執行低延遲推理。",
+      "en": "Cloudflare has made the model weights for Clairic and Clairic-flash openly available. This gives developers building on edge computing architectures a lightweight, customizable open model option for distributed inference pipelines."
+     },
+     "source": "https://blog.cloudflare.com/open-clairic/",
+     "tags": [
+      "Cloudflare",
+      "OpenWeights",
+      "EdgeAI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Allen AI 發表開源深度研究代理 DR Tulu 2，在多樣化模擬環境中訓練",
+      "en": "Allen AI introduces DR Tulu 2, an open deep research agent trained in simulated environments"
+     },
+     "detail": {
+      "zh": "AI2 釋出開源深層研究 Agent 模型 DR Tulu 2，聚焦多步檢索、長文本綜合與自我驗證。透過廣泛的模擬互動環境訓練，開發者可以直接取得該代理的訓練管線與研究架構以自建自律系統。",
+      "en": "The Allen Institute for AI launched DR Tulu 2, an open-weight deep research agent trained across diverse simulated web environments to improve complex information synthesis, long-context retrieval, and autonomous multi-step reasoning."
+     },
+     "source": "https://huggingface.co/blog/allenai/dr-tulu2",
+     "tags": [
+      "AllenAI",
+      "Agents",
+      "OpenSource"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "IBM Granite Docling V2：用於端到端文檔轉換的輕量視覺語言模型",
+      "en": "IBM releases Granite Docling V2, compact vision-language models for document parsing"
+     },
+     "detail": {
+      "zh": "IBM 推出 Docling V2 視覺語言模型，專門解決複雜 PDF、表格及掃描檔案的結構化轉換難題。模型參數量精簡，能在標準伺服器乃至端側硬體上高效執行，大幅簡化 RAG 流程中的前處理管線。",
+      "en": "IBM Research open-sourced Granite Docling V2, a compact vision-language model tailored for converting messy PDFs and complex document layouts into structured data, offering an efficient preprocessing component for RAG systems."
+     },
+     "source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+     "tags": [
+      "IBM",
+      "VLM",
+      "DocParsing",
+      "RAG"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Belfort Labs 實現同態加密 Llama 3.1 8B 推理，速度達 1.7 tok/s",
+      "en": "Belfort Labs runs fully homomorphic encrypted Llama 3.1 8B at 1.7 tok/s"
+     },
+     "detail": {
+      "zh": "開發團隊成功在全同態加密（FHE）狀態下運行 Llama 3.1 8B，實現 1.7 tokens/s 的推理速度。這代表使用者可以在完全不向雲端主機暴露明文輸入與輸出的情況下執行 LLM，對高隱私金融與醫療場景具指標性意義。",
+      "en": "Belfort Labs demonstrated practical Fully Homomorphic Encryption (FHE) inference running Llama 3.1 8B at 1.7 tokens per second. This allows client data and outputs to remain entirely encrypted in-flight and in-memory on remote cloud hardware."
+     },
+     "source": "https://bel.belfortlabs.com/",
+     "tags": [
+      "FHE",
+      "Privacy",
+      "LLM",
+      "Security"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Hetzner 推出 Inference API，平價基礎設施進軍代管 LLM 市場",
+      "en": "Hetzner launches Serverless Inference API, bringing low-cost hosting to LLMs"
+     },
+     "detail": {
+      "zh": "以高性價比伺服器聞名的 Hetzner 宣布推出官方託管的 Inference API 服務。此舉讓不想承擔三大雲高昂計費的團隊，能以更平價的 API 價格調用熱門開源模型，降低個人與新創團隊的推理成本。",
+      "en": "Hetzner has unveiled its own hosted Inference API, expanding its bare-metal cost advantages into managed LLM serving. The service provides budget-conscious developers an economical alternative to major cloud providers for querying open-source models."
+     },
+     "source": "https://www.hetzner.com/ai/inference-api/",
+     "tags": [
+      "Hetzner",
+      "Inference",
+      "Cloud",
+      "API"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "DoorDash 透過架構改造降低 98% LLM 搜尋成本且不失準確度",
+      "en": "DoorDash cuts LLM search infrastructure costs by 98% without losing precision"
+     },
+     "detail": {
+      "zh": "DoorDash 工程團隊分享了搜尋系統的降本實務，藉由重構提示、結合輕量判別模型與快取機制，在維持語意匹配精準度的前提下成功壓低 98% 的大型語言模型調用支出，對產線系統架構有極高參考價值。",
+      "en": "DoorDash engineering detailed how they restructured their LLM-backed search infrastructure using targeted distillation, structured caching, and smaller classification gates to drop inference costs by 98% while maintaining retrieval accuracy."
+     },
+     "source": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+     "tags": [
+      "Engineering",
+      "CostOptimization",
+      "Search",
+      "Architecture"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Prompt 快取成本實測：Claude 5 分鐘 vs GPT 30 分鐘 TTL 的暫停代價",
+      "en": "Benchmarking Prompt Caching: The true cost of Claude's 5-minute vs GPT's 30-minute TTL"
+     },
+     "detail": {
+      "zh": "Requesty 發布評測分析 Anthropic 與 OpenAI 在 Prompt Caching 機制上的實務差異。Claude 較短的 5 分鐘 TTL 在包含人機互動等待的場景下極易失效，導致實際帳單成本遠高於具備 30 分鐘緩存窗口的 GPT 模型。",
+      "en": "A quantitative analysis by Requesty compares prompt caching economics across providers, showing that Anthropic's short 5-minute cache TTL frequently invalidates during human-in-the-loop pauses, driving operational costs higher than OpenAI's 30-minute window."
+     },
+     "source": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "tags": [
+      "PromptCaching",
+      "Claude",
+      "OpenAI",
+      "CostAnalysis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Google DeepMind 發表 CellGemma：預測細胞反應以加速癌症療法研究",
+      "en": "Google DeepMind introduces CellGemma to model cellular responses for cancer research"
+     },
+     "detail": {
+      "zh": "DeepMind 以 Gemma 架構為基礎打造 CellGemma 特化模型，用於預測不同藥物刺激下的單細胞基因表達變化。該研究展現了將基礎 LLM 架構轉換為分子生物學動態預測引擎的潛力。",
+      "en": "Google DeepMind released CellGemma, an adapted biological foundation model designed to predict single-cell gene expression shifts under therapeutic treatments, accelerating computational drug discovery and oncology workflows."
+     },
+     "source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "tags": [
+      "DeepMind",
+      "Gemma",
+      "BioAI",
+      "Research"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google Antigravity：利用自動化文獻管理與引用檢驗構建高可信科學數據集",
+      "en": "Google Antigravity enables rigorous scientific citation verification and dataset curation"
+     },
+     "detail": {
+      "zh": "DeepMind 揭露 Google Antigravity 計畫中的科學文獻處理技術，能精準提取論文中的實驗數據、自動校驗引用溯源並降低幻覺，旨在為科學 AI 模型提供高純度的結構化訓練數據。",
+      "en": "Google DeepMind showcased Antigravity's tooling for parsing scientific literature, resolving ambiguous source citations, and curating verified datasets to prevent AI hallucination propagation in downstream research models."
+     },
+     "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "tags": [
+      "DeepMind",
+      "Science",
+      "Dataset",
+      "Research"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "NVIDIA 發布 AutoFA：實現模型缺陷精準標靶微調的新方法",
+      "en": "NVIDIA reveals AutoFA for targeted automated fine-tuning on model failure points"
+     },
+     "detail": {
+      "zh": "NVIDIA 發表 AutoFA 研究技術，專注於自動化定位模型在特定邊界條件下的失效模式（Failure Analysis），並在不破壞模型原有能力的情況下進行局部權重修復，顯著提升微調效率。",
+      "en": "NVIDIA introduced AutoFA, a targeted framework that pinpoints failure patterns in LLMs and performs surgical fine-tuning on problematic distributions without inducing catastrophic forgetting across generalized capabilities."
+     },
+     "source": "https://huggingface.co/blog/nvidia/autofa",
+     "tags": [
+      "NVIDIA",
+      "FineTuning",
+      "Alignment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "黃仁勳出席國會聽證會：捍衛中國晶片策略並否認違反出口管制",
+      "en": "Jensen Huang testifies before Congress, defending China strategy against security concerns"
+     },
+     "detail": {
+      "zh": "NVIDIA 執行長黃仁勳針對國會議員對國家安全及晶片走私的質詢進行答辯。他坦承在某些人脈互動中存在失誤，但重申公司嚴格遵循美國禁令並持續強化經銷通路的追蹤與合規審查。",
+      "en": "NVIDIA CEO Jensen Huang addressed congressional concerns regarding illicit chip diversions and export control compliance. While admitting past communication oversights, he maintained that NVIDIA strictly adheres to US trade sanctions and is implementing tighter supply tracking."
+     },
+     "source": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "tags": [
+      "NVIDIA",
+      "Hardware",
+      "Policy",
+      "Regulation"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Valve 因大量 AI 劣質遊戲湧入而取消 2027 年 2 月 Steam 新品節",
+      "en": "Valve cancels February 2027 Steam Next Fest under onslaught of low-effort AI slop"
+     },
+     "detail": {
+      "zh": "Valve 宣布取消原定舉行的 Steam Next Fest，主因是平台遭大量由生成式 AI 粗製濫造的遊戲展示品（AI slop）淹沒，審查機制已不堪負荷。官方表示需要時間重組審核流程以確保獨立開發者的能見度。",
+      "en": "Valve canceled its planned February 2027 Steam Next Fest, conceding that its manual review pipeline was overwhelmed by an influx of low-effort, AI-generated submissions, forcing a complete overhaul of game submission gates."
+     },
+     "source": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "tags": [
+      "Valve",
+      "Gaming",
+      "Ecosystem",
+      "Regulation"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "破產清算中的 Character.AI 擬以千萬美元出售用戶資料，引發 42 州檢察長阻擋",
+      "en": "Bankrupt Character.AI seeks $10M sale of user chat history, triggering multi-state probe"
+     },
+     "detail": {
+      "zh": "曾經估值突破 10 億美元的 Character.AI 破產後計畫向匿名買家出售用戶對話資料，全美 42 位州檢察長已提出抗告，警告買方不受原隱私條款約束，對青少年及使用者機敏個資構成嚴重威脅。",
+      "en": "Bankrupt chatbot platform Character.AI attempted to sell its user chat logs to an undisclosed bidder for $10 million, prompting 42 state attorneys general to intervene over concerns that the buyer would bypass existing consumer privacy commitments."
+     },
+     "source": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "tags": [
+      "CharacterAI",
+      "Privacy",
+      "Legal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "Google 調整隱私設定：允許使用者在保留搜尋歷史的同時退出 AI 訓練池",
+      "en": "Google now lets users opt out of AI model training without sacrificing search history"
+     },
+     "source": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+     "headline": {
+      "zh": "AT Protocol 推出 Spaces 公開測試版，為去中心化網路引入私密與群組資料分享模式",
+      "en": "AT Protocol launches Spaces public beta, adding selectively shared private data pools to Bluesky's network"
+     },
+     "source": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+    },
+    {
+     "headline": {
+      "zh": "NVIDIA 與 SpaceX 聯手展示專為衛星設計的 Kyber Galaxy 太空 AI 伺服器，搭載 72 顆 Rubin GPU",
+      "en": "Nvidia and SpaceX unveil Kyber Galaxy satellite AI servers packing 72 Rubin GPUs for space deployments"
+     },
+     "source": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+    },
+    {
+     "headline": {
+      "zh": "Datasette 釋出 1.0a45，支援跨表格與行頁面的多對多關聯即時編輯",
+      "en": "Datasette 1.0a45 released with native editing and visualization for many-to-many relationships"
+     },
+     "source": "https://simonwillison.net/2026/Dec/1/datasette/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-02T07:03+08:00"
+}

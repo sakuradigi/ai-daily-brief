@@ -1,6 +1,14 @@
 {
- "latest": "2026-11-30",
+ "latest": "2026-12-02",
  "reports": [
+  {
+   "date": "2026-12-02",
+   "type": "daily",
+   "summary": {
+    "zh": "Amazon 發布開源模型 Ergo，Anthropic 密碼學研究引熱議，Astral 推 ty 1.0",
+    "en": "Amazon drops open-weight Ergo, Anthropic crypto findings debated, Astral releases ty 1.0"
+   }
+  },
   {
    "date": "2026-11-30",
    "type": "weekly",
