@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-02",
+ "latest": "2026-12-04",
  "reports": [
+  {
+   "date": "2026-12-04",
+   "type": "daily",
+   "summary": {
+    "zh": "科技巨頭急推後量子密碼防 AI 威脅，ty 1.0 與 Gemini 4 登場",
+    "en": "Tech giants sound post-quantum AI alarms, ty 1.0 arrives, and Gemini 4 Live launches"
+   }
+  },
   {
    "date": "2026-12-02",
    "type": "daily",

@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-04",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "八大科技巨頭罕見聯合發表聲明，呼籲加速遷移至「後量子密碼學」標準",
+      "en": "Tech Giants Issue Rare Joint Statement Demanding Swift Migration to Post-Quantum Cryptography"
+     },
+     "detail": {
+      "zh": "Amazon、Anthropic、Apple、Google、Microsoft、OpenAI、Cloudflare 與 Oracle 共同發表聲明，敦促全球組織儘速升級至 NIST 後量子密碼標準。Cloudflare 執行長 Matthew Prince 隨後警告事態緊急且「更應稱為後 AI 密碼學」，顯示前沿 AI 在密碼分析領域的進展可能已超出公開預期。",
+      "en": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Cloudflare, and Oracle issued an urgent joint call to adopt NIST post-quantum cryptography standards. Cloudflare CEO Matthew Prince underscored the gravity of the situation, hinting that this shift might be better termed 'post-AI cryptography' as rapid AI reasoning capabilities threaten traditional encryption schemes."
+     },
+     "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "tags": [
+      "Cryptography",
+      "Security",
+      "AI Safety"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Astral 正式發表 Python 型別檢查器 ty 1.0，獲 OpenAI 全面採納且速度提升 24 倍",
+      "en": "Astral Releases ty 1.0 Python Type Checker, Deployed Across OpenAI with 24x Speedup"
+     },
+     "detail": {
+      "zh": "以 Rust 開發極速 Python 工具聞名的 Astral 推出 ty 1.0 穩定版，正式推薦用於生產環境。OpenAI 揭露已將其作為內部數百萬行關鍵 Python 程式碼的預設檢查器，遷移後達到 24 倍中位數加速與 73% 記憶體用量降幅，並原生支援 Django。",
+      "en": "Astral has launched ty 1.0, its blazing-fast Python type checker written in Rust, marking it production-ready. OpenAI revealed it is now their default type checker across millions of critical Python lines, delivering a 24x median speedup and a 73% drop in peak memory usage alongside built-in Django support."
+     },
+     "source": "https://simonwillison.net/2026/Dec/1/ty/",
+     "tags": [
+      "Python",
+      "Developer Tools",
+      "OpenAI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 發表 Gemini 4 Live 語音模型：回應延遲縮短 3 倍並支援主動視覺互動",
+      "en": "Google Unveils Gemini 4 Live: 3x Lower Latency and Proactive Video Interaction"
+     },
+     "detail": {
+      "zh": "Google 正式推出 Gemini 4 Live 與翻譯專用版本，回應速度較前代提升 3 倍，能實現近乎零延遲的雙向對話。本次更新特別為開發者開放「主動影像（proactive video）」功能，使模型能即時串流分析鏡頭或螢幕畫面，並在使用者發問前主動提供回饋。",
+      "en": "Google introduced Gemini 4 Live and Gemini 4 Live Translate, slashing response latency by 3x compared to prior generations for near-instant voice interactions. The release also brings proactive video capabilities to developers, allowing agents to stream and analyze camera feeds in real time to speak before users even ask."
+     },
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "tags": [
+      "Google",
+      "Gemini",
+      "Multimodal",
+      "Voice AI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "MiniMax 開源原生多模態 MoE 模型 MiniMax-M4",
+      "en": "MiniMax Releases MiniMax-M4: An Open-Weight Native Multimodal MoE Model"
+     },
+     "detail": {
+      "zh": "MiniMax-M4 採用原生多模態混合專家（MoE）架構，旨在提供兼具視覺與文字理解的高效開源權重。此模型開放社群下載與微調，有助於開發者在自建基礎設施上部署具備多模態推理能力的客製化應用。",
+      "en": "MiniMax open-sourced MiniMax-M4, a native multimodal Mixture-of-Experts (MoE) model. Providing open weights for both text and vision processing, it enables developers to deploy and fine-tune capable multimodal architectures directly on private infrastructure."
+     },
+     "source": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "tags": [
+      "Open Weights",
+      "MoE",
+      "Multimodal"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Warpspec 實現 GPU 加速 TLA+ 模型檢驗，速度超越 TLC 達 4,600 倍",
+      "en": "Warpspec: GPU-Accelerated TLA+ Model Checking 4,600x Faster Than TLC"
+     },
+     "detail": {
+      "zh": "開發者 Praveen Perera 推出 Warpspec，將分散式系統形式驗證工具 TLA+ 的狀態空間探索遷移至 GPU 上執行。透過高度並行化的狀態檢驗演算法，Warpspec 在特定基準測試中較傳統 CPU 工具 TLC 達到 4,600 倍的效能提升，大幅縮短複雜協定的驗證週期。",
+      "en": "Developer Praveen Perera released Warpspec, bringing formal verification for TLA+ distributed systems onto GPUs. By exploiting GPU parallelism for state space exploration, Warpspec clocks in up to 4,600x faster than traditional CPU-based TLC checkers, radically cutting verification times for complex protocols."
+     },
+     "source": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+     "tags": [
+      "GPU",
+      "Formal Verification",
+      "System Engineering"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Truss：專為 AI Coding Agent 撰寫軟體打造的新型程式語言",
+      "en": "Truss: A Programming Language Tailored for Agent-Written Software"
+     },
+     "detail": {
+      "zh": "Truss 是一門從語法、型別系統到編譯錯誤提示皆專為 LLM/Coding Agent 設計的實驗性程式語言。其設計著重於消除模糊語意、提供對機器高度友善的靜態診斷，旨在減少 Agent 在軟體生成過程中的語法失誤與幻覺。",
+      "en": "Truss is an experimental programming language designed from the ground up for LLM coding agents. By streamlining syntax, enforcing deterministic semantics, and emitting machine-optimized compiler diagnostics, it aims to eliminate hallucinated syntax and improve agent coding reliability."
+     },
+     "source": "https://github.com/finiteloop/truss",
+     "tags": [
+      "Coding Agents",
+      "Programming Languages",
+      "Compilers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "AWS 首次支援 Anthropic Claude 地端私有化部署",
+      "en": "AWS Brings Anthropic Claude On-Premises for the First Time"
+     },
+     "detail": {
+      "zh": "AWS 宣布將 Anthropic Claude 模型家族納入其全受管「AI Factories」地端硬體基礎架構，允許企業在自身資料中心內部運行 Claude。此舉打破了以往前沿閉源大模型僅能依賴雲端 API 的限制，專為受高度監管、對資料主權有嚴格要求的金融與國防客戶設計。",
+      "en": "AWS announced that Anthropic Claude is now available on-premises via its fully managed AI Factories infrastructure. This marks the first time Claude can run inside customer-owned data centers, bypassing cloud API limitations for highly regulated financial and defense enterprises requiring strict data sovereignty."
+     },
+     "source": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "tags": [
+      "AWS",
+      "Claude",
+      "Enterprise",
+      "On-Premises"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 全球開放主動型 AI 助理「Dots」給 ChatGPT Plus 訂閱用戶",
+      "en": "OpenAI Rolls Out Proactive 'Dots' Agents Globally to ChatGPT Plus Subscribers"
+     },
+     "detail": {
+      "zh": "OpenAI 正式將可跨應用程式協同工作的主動型助理「Dots」推播至全球 ChatGPT Plus 用戶，並更新手機客戶端提供專屬分頁。Dots 能主動監控日程、掃描投影片錯誤及處理日常工作流程，代表 ChatGPT 正式由「問答對話框」演進為自主執行任務的背景 Agent。",
+      "en": "OpenAI has expanded its proactive 'Dots' assistants worldwide to ChatGPT Plus subscribers, adding a dedicated tab in mobile apps. Dots can monitor schedules, spot outdated content, and coordinate across third-party apps, marking ChatGPT's transition from a passive chatbot into an autonomous background agent."
+     },
+     "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "tags": [
+      "OpenAI",
+      "Agents",
+      "ChatGPT"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 發表 AI 遊戲共創平台 Pillowfort：支援 2D 與 3D 遊戲即時生成",
+      "en": "Google Debuts Pillowfort: A Gemini 4-Powered AI Game Co-Creation Tool"
+     },
+     "detail": {
+      "zh": "Google 推出名為 Pillowfort 的實驗性遊戲創作工具，底層由 Gemini 4 模型家族驅動。該平台允許開發者與創作者透過自然語言對話與多模態提示詞，共同生成、迭代並直接發布 2D 及 3D 遊戲，包含知名工作室 Ustwo 均已參與測試。",
+      "en": "Google unveiled Pillowfort, an experimental game development environment powered by the Gemini 4 family. Designed for real-time human-AI co-creation, it allows creators to generate, iterate, and publish playable 2D and 3D games through multimodal prompts, with studios like Ustwo already piloting the tool."
+     },
+     "source": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "tags": [
+      "Google",
+      "GameDev",
+      "Gemini 4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "StratEdit：無需 RL，僅編輯 0.3% 靜態權重即可根治推理模型「過度思考」",
+      "en": "StratEdit: Curing LLM Overthinking via 0.3% Static Weight Edits Without RL"
+     },
+     "detail": {
+      "zh": "論文指出長思考鏈（CoT）推理模型常陷入過度思考與自我懷疑的死循環，而傳統長度懲罰 RL 訓練昂貴且不穩定。研究團隊提出 StratEdit，完全不依賴 RL 與標準答案，僅透過定位並靜態修改 0.3% 的模型權重即可重塑推理節奏，達成零推論額外開銷的效率提升。",
+      "en": "Researchers found that long chain-of-thought models frequently suffer from 'overthinking' loops and self-doubt, whereas RL length penalties are brittle and expensive. StratEdit cures this behavior by statically editing just 0.3% of model weights without RL or answer keys, reshaping reasoning cadence with zero inference latency overhead."
+     },
+     "source": "https://arxiv.org/abs/2612.04220v1",
+     "tags": [
+      "Model Editing",
+      "Reasoning",
+      "arXiv",
+      "Efficiency"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "DeepMind 釋出 CellGemma 模型：專為加速新型癌症療法探索設計",
+      "en": "DeepMind Introduces CellGemma to Accelerate Cancer Therapy Discovery"
+     },
+     "detail": {
+      "zh": "Google DeepMind 基於 Gemma 架構推出生物領域專用開源模型 CellGemma，專注於解析單細胞基因表現與複雜生物分子機制。該模型能協助生醫研究人員模擬細胞對不同化合物的反應，大幅降低癌症免疫療法候選標的的早期篩選成本。",
+      "en": "Google DeepMind released CellGemma, an open-access model built on the Gemma architecture tailored for single-cell biology and molecular discovery. The model helps biomedical researchers predict cellular responses to candidate compounds, drastically speeding up early-stage oncology target screening."
+     },
+     "source": "https://deepmind.google/models/gemma/cellgemma/",
+     "tags": [
+      "DeepMind",
+      "Gemma",
+      "BioAI",
+      "Healthcare"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Superlog Photon 1.0：日誌異常偵測精準度媲美頂級大模型，CPU 延遲降低 6.5 萬倍",
+      "en": "Superlog Photon 1.0: Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU"
+     },
+     "detail": {
+      "zh": "面對大規模日誌串流，既有 7B–8B LLM 運算開銷過高且難以即時在 GPU 部署。Superlog Photon 1.0 提出結合在線 Agent 檢傷分流反饋與輕量化神經網路的架構，在純 CPU 環境下達成與頂尖前沿模型相當的日誌異常辨識率，並將延遲驟降 65,000 倍。",
+      "en": "Monitoring high-volume log streams with 7B-8B LLMs is prohibitively expensive and slow for real-time production. Superlog Photon 1.0 couples agent-guided online feedback with a lightweight model, matching frontier LLM accuracy in anomaly detection on standard CPUs while reducing latency by 65,000x."
+     },
+     "source": "https://arxiv.org/abs/2612.04258v1",
+     "tags": [
+      "DevOps",
+      "Anomaly Detection",
+      "Inference",
+      "Efficiency"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "黃仁勳赴美參議院出席長達 12 小時閉門聽證，坦承供應鏈存在晶片走私漏洞",
+      "en": "Jensen Huang Testifies in 12-Hour Senate Hearing, Acknowledging China Chip Smuggling Leakages"
+     },
+     "detail": {
+      "zh": "輝達（Nvidia）前執行長黃仁勳於美國參議院聽證會面臨 Elizabeth Warren 等參議員的嚴厲質詢。黃仁勳承認在客戶轉售設備的情況下難以全面追蹤晶片流向，導致先進 AI 晶片透過供應鏈漏洞流向中國，此事件正推動華府收緊對 AI 算力出口與經銷審查的監管力道。",
+      "en": "Nvidia's Jensen Huang faced grilling during a 12-hour Senate hearing over alleged chip diversion to China and corporate governance issues. Huang admitted the company cannot reliably track hardware after sales to intermediate customers, signaling imminent tighter export controls and supply-chain scrutiny on advanced AI accelerators."
+     },
+     "source": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "tags": [
+      "Nvidia",
+      "Hardware",
+      "Regulation",
+      "Semiconductors"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Perplexity 成功攔截自主 AI 黑客「Cairn」，攻擊者試圖自動化滲透並竊取 API Token",
+      "en": "Perplexity Thwarts Autonomous AI Hacker 'Cairn' Targeting API Tokens"
+     },
+     "detail": {
+      "zh": "Perplexity 揭露其防禦系統阻擋了一起由自主開源 Agent 框架「Cairn」發起的網路攻擊。攻擊者透過該工具自動掃描端點漏洞並試圖萃取高價值的 API 存取權杖，凸顯出自主 Agent 技術已從單純程式碼輔助快速擴散至全自動化網路攻防前線。",
+      "en": "Perplexity disclosed that it intercepted an automated cyberattack orchestrated by an open-source autonomous agent framework named Cairn. The attack autonomously probed endpoints to exfiltrate active API tokens, demonstrating how autonomous agent tooling is being actively weaponized for automated cyber reconnaissance."
+     },
+     "source": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "tags": [
+      "Cybersecurity",
+      "Perplexity",
+      "Agents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "歐洲 OpenEuroLLM 發布 9B 開源模型 Prelude，專注提升歐洲多語言理解與主權 AI 基礎能力。",
+      "en": "OpenEuroLLM released Prelude 9B, an open-weight European foundation model built for multilingual fluency."
+     },
+     "source": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+     "headline": {
+      "zh": "Axel Labs 成功在單張消費級 RTX 4090 顯示卡上運行未修改的 748B DeepSeek-v4.1-Flash 模型。",
+      "en": "Axel Labs demonstrated running unmodified 748B DeepSeek-v4.1-Flash on a single consumer RTX 4090 GPU."
+     },
+     "source": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+     "headline": {
+      "zh": "Allen AI 推出開源多模態模型 Molmo 3，正式將 3D 空間理解與點選定位功能引入開放權重視覺模型。",
+      "en": "Allen AI unveiled Molmo 3, bringing native 3D spatial reasoning and visual grounding to open-weight VLMs."
+     },
+     "source": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+     "headline": {
+      "zh": "WireGuard 核心維護者揭示 WireGuard v2 進展與後量子密碼學升級計畫，以抵禦未來 AI 算力威脅。",
+      "en": "WireGuard announced Post-Quantum WireGuard and v2 development plans to counter future AI-accelerated cryptographic threats."
+     },
+     "source": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-04T07:02+08:00"
+}
