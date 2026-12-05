@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-06",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 與 Anthropic 發布聯合聲明：未發布模型發現現行網路加密演算法漏洞",
+      "en": "OpenAI and Anthropic issue joint statement on cryptographic weaknesses discovered by frontier models"
+     },
+     "detail": {
+      "zh": "兩家實驗室在測試未發布模型時，各自發現了支撐現今網際網路加密的數學缺陷，證實長久以來的理論弱點。官方強調這並未威脅 NIST 評定的後量子密碼學（PQC）標準，但敦促全球基礎設施加速升級至抗量子加密架構。",
+      "en": "Researchers testing unreleased frontier models independently uncovered mathematical flaws in existing public-key encryption schemes. While NIST's post-quantum cryptography standards remain unaffected and there is no immediate public threat, both labs are urging rapid migration to post-quantum infrastructure."
+     },
+     "source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "tags": [
+      "Security",
+      "Cryptography",
+      "Frontier AI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 釋出重大拓撲學論文：推翻四維平滑龐加萊猜想",
+      "en": "OpenAI preprints disprove the Smooth Four-Dimensional Poincaré Conjecture"
+     },
+     "detail": {
+      "zh": "OpenAI 數學團隊釋出預印本，利用 Khovanov 同調檢測到異質四維球體（exotic four-spheres），正式宣告平滑四維龐加萊猜想不成立。此研究展現了先進 AI 輔助符號推導與高難度數學結構探索的巨大突破。",
+      "en": "OpenAI's math team published preprints detecting exotic four-spheres using Khovanov homology, effectively disproving the smooth 4D Poincaré conjecture. The result marks a historic milestone in AI-assisted pure mathematics and symbolic deduction."
+     },
+     "source": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "tags": [
+      "Research",
+      "Mathematics",
+      "OpenAI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Mistral 推出 Vibe：專為龐大程式庫設計的編碼代理人",
+      "en": "Mistral announces Vibe: A coding agent tailored for massive codebases"
+     },
+     "detail": {
+      "zh": "Mistral 發布全新編碼代理產品 Vibe，鎖定複雜且龐大的專案架構（chonky codebases），強調跨檔案上下文管理與高精度代碼重構能力。這代表開發者工具市場正從單純的代碼補全轉向大規模專案層級的自主維護。",
+      "en": "Mistral has introduced Vibe, an agentic coding tool optimized for large-scale enterprise repositories. It addresses repository-wide context tracking and complex refactoring, continuing the industry shift from line completion to autonomous codebase management."
+     },
+     "source": "https://mistral.ai/products/vibe/",
+     "tags": [
+      "DevTools",
+      "Coding Agents",
+      "Mistral"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 開源 mcpfs：基於 Model Context Protocol 的檔案系統工具庫",
+      "en": "OpenAI open-sources mcpfs: File system tooling built for MCP"
+     },
+     "detail": {
+      "zh": "OpenAI 釋出開源專案 mcpfs，為 Anthropic 倡導的 Model Context Protocol（MCP）提供標準化的檔案系統操作接口。開發者可透過標準協定讓代理人安全、可控地讀寫本機與遠端目錄結構。",
+      "en": "OpenAI released mcpfs, a standardized file-system interface for the Model Context Protocol (MCP). It enables autonomous agents to interact safely with local and remote directory trees through open standards."
+     },
+     "source": "https://github.com/openai/mcpfs",
+     "tags": [
+      "MCP",
+      "Open Source",
+      "File System"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "ArtexPot：能反向反制攻擊型 AI Agent 的新型蜜罐工具",
+      "en": "ArtexPot: Honeypots designed to counter-exploit rogue AI agents"
+     },
+     "detail": {
+      "zh": "社群釋出開源安全專案 ArtexPot，專門誘捕並反制自動化自主滲透 AI。透過注入惡意提示詞陷阱（prompt injection payloads）與反向利用鏈，它能在自動攻擊腳本侵入時反向控制攻擊者環境。",
+      "en": "The open-source ArtexPot framework deploys dynamic honeypots tailored against autonomous offensive agents. By embedding adversarial prompts and exploit payloads in decoy targets, it can compromise or disable the attacking agent's runtime."
+     },
+     "source": "https://github.com/NebuSec/ArtexPot",
+     "tags": [
+      "Security",
+      "Honeypot",
+      "Agent Security"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "純 LLM 生成的 Commodore 64 3D 第一人稱組合語言遊戲開源",
+      "en": "Community member open-sources C64 3D first-person game written entirely in assembly by LLM"
+     },
+     "detail": {
+      "zh": "開發者 needlestack 釋出 lest-c64 專案，展示由大型語言模型直接產生的 6502 組合語言程式碼，在極度受限的 C64 硬體上成功渲染 3D 迷宮視角。這展示了模型在低階記憶體限制與極端語法規範下的硬核生成潛力。",
+      "en": "The lest-c64 project demonstrates a working 3D first-person engine for the Commodore 64, generated entirely in 6502 assembly by an LLM. It highlights advancing capabilities in low-level, memory-constrained systems programming."
+     },
+     "source": "https://github.com/needlestack/lest-c64",
+     "tags": [
+      "Assembly",
+      "Retrocomputing",
+      "Code Generation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Anthropic 為 Claude 推出個人理財分析功能",
+      "en": "Anthropic introduces native Personal Finance capabilities in Claude"
+     },
+     "detail": {
+      "zh": "Claude 官方資源釋出個人財務整合應用，允許用戶安全導入帳務與投資數據，藉由大型模型進行資產配置分析、開銷追蹤與預算規劃。此舉加深了 Claude 在結構化數據分析與日常決策輔助的消費端落地。",
+      "en": "Anthropic introduced personal finance integration within Claude, enabling automated budget parsing, investment review, and asset allocation advice. The launch extends Claude's reach into structured consumer financial tooling."
+     },
+     "source": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+     "tags": [
+      "Claude",
+      "Fintech",
+      "Productivity"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Make Me a Million-Bench：考驗 AI 在真實世界自主創業的評測基準",
+      "en": "Make Me a Million-Bench: An evaluation benchmark testing agents running real-world startups"
+     },
+     "detail": {
+      "zh": "Andon Labs 發布新基準測試 MMM-Bench，不再評估玩具代碼或合成任務，而是評估 AI 代理人在真實商業環境中建立公司、獲取用戶與營運獲利的端到端能力，直擊自主代理人的經濟效益瓶頸。",
+      "en": "Andon Labs launched MMM-Bench to evaluate agentic systems on real-world business generation rather than synthetic puzzles. The benchmark measures how well autonomous models can launch, market, and monetize real companies."
+     },
+     "source": "https://andonlabs.com/evals/mmm-bench",
+     "tags": [
+      "Benchmark",
+      "Agents",
+      "Evaluation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "通義千問釋出 Qwen 4：聚焦終端設備本地推論架構",
+      "en": "Alibaba introduces Qwen 4 with a strong focus on on-device deployment"
+     },
+     "detail": {
+      "zh": "阿里釋出 Qwen 4 系列，顯著提升小型化模型在邊緣設備上的推論吞吐量與能耗比，並在指令遵循與工具呼叫能力上逼近雲端基準。對邊緣 AI 與隱私優先的本機開發環境帶來直接助力。",
+      "en": "Alibaba released the Qwen 4 model lineup on Hugging Face, optimized for local on-device inference with reduced latency and low power consumption. It brings enterprise-grade agent and reasoning capabilities directly to consumer hardware."
+     },
+     "source": "https://huggingface.co/blog/qwen4",
+     "tags": [
+      "Qwen",
+      "Edge AI",
+      "Local Models"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Ash：專為邊緣機器人設計的具身實體 AI 模型",
+      "en": "Ash: Compact Physical AI model engineered for edge robotics"
+     },
+     "detail": {
+      "zh": "Multiverse Computing 於 Hugging Face 公布緊湊型實體 AI 模型 Ash，專門解決邊緣機器人感知與動作控制的高延遲痛點。該模型可在低算力嵌入式晶片上完成多模態感知與實時物理決策。",
+      "en": "Multiverse Computing unveiled Ash, a compact physical AI model designed for low-latency robotics inference at the edge. The architecture allows embedded hardware to run multimodal real-time motor and sensory control."
+     },
+     "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "tags": [
+      "Physical AI",
+      "Robotics",
+      "Edge Computing"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Anthropic 發表前沿能力衡量框架：動態步調控制模型安全釋出",
+      "en": "Anthropic details capabilities measurement framework for frontier pacing"
+     },
+     "detail": {
+      "zh": "Anthropic 釋出關於前沿模型能力評估的研究報告，提出一套持續量化模型進展的指標體系，用以決定對應安全等級（ASL）的觸發門檻，為高風險能力（如網路滲透、生物風險）設定客觀防線。",
+      "en": "Anthropic published empirical methodologies for tracking rapid capability jumps in frontier models. The pacing framework serves as the empirical trigger for elevating AI Safety Levels (ASL) and deploying specialized mitigations."
+     },
+     "source": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "tags": [
+      "AI Safety",
+      "Evaluation",
+      "Anthropic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "台積電亞利桑那晶圓廠追加千億美元投資以滿足 AI 算力需求",
+      "en": "TSMC commits additional $100B to Arizona fabs amid AI silicon demand"
+     },
+     "detail": {
+      "zh": "為應對全球 AI 晶片代工產能嚴重吃緊，台積電宣布向亞利桑那州先進晶圓製造廠注資 1,000 億美元擴建。這筆擴產將有助於緩解長期的先進封裝與 3nm/2nm 節點供應瓶頸。",
+      "en": "TSMC is adding $100 billion to its Arizona manufacturing operations to address insatiable demand for cutting-edge accelerator silicon. The expansion aims to relieve persistent bottlenecks across advanced packaging and sub-3nm nodes."
+     },
+     "source": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "tags": [
+      "Semiconductors",
+      "Hardware",
+      "TSMC"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "DoorDash 遭遇資料外洩：駭客利用「自動化 AI 工具」發動滲透",
+      "en": "DoorDash confirms breach after attackers deploy automated AI intrusion tools"
+     },
+     "detail": {
+      "zh": "DoorDash 發布資安公告，指出 11 月發生外洩事件導致部分用戶個資曝光，攻擊者採用了自動化 AI 工具規避檢測。這標誌著自主 AI 滲透工具已經從紅隊 PoC 概念演變為實戰威脅。",
+      "en": "DoorDash disclosed a cybersecurity incident impacting user personal information, confirming adversaries leveraged automated AI tooling during the attack. The breach signals a shift from theoretical agent exploits into live production cyber incidents."
+     },
+     "source": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "tags": [
+      "Cybersecurity",
+      "Data Breach",
+      "Offensive AI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "YouTube 宣布取消「純 AI 生成」音樂歌曲的訂閱分潤資格。",
+      "en": "YouTube eliminates subscription revenue-sharing payouts for fully AI-generated music tracks."
+     },
+     "source": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+     "headline": {
+      "zh": "GCP 警報延遲 10 小時觸發，開發者因 Vertex AI 突增負載遭追繳 7.6 萬美元。",
+      "en": "A 10-hour GCP billing alert delay led to a $76K Vertex AI overrun sent to collections."
+     },
+     "source": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 為加州公務機關提供免平台月租且 API 用量半價的 ChatGPT Enterprise 專案。",
+      "en": "OpenAI offers California public agencies ChatGPT Enterprise with zero seat fees and 50% usage discounts."
+     },
+     "source": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+     "headline": {
+      "zh": "研究指出 Claude 等當前主流 Frontier 模型依然對舊型越獄提示詞手法缺乏足夠防禦力。",
+      "en": "Security researchers demonstrate that current Claude versions remain vulnerable to classic jailbreak exploits."
+     },
+     "source": "https://spectrum.ieee.org/anthropic-ipo-security"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-06T07:01+08:00"
+}

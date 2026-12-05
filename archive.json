@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-04",
+ "latest": "2026-12-06",
  "reports": [
+  {
+   "date": "2026-12-06",
+   "type": "daily",
+   "summary": {
+    "zh": "AI攻破現行加密數學基礎；開源工具湧現",
+    "en": "AI exposes cryptographic flaws; open-source tooling surges"
+   }
+  },
   {
    "date": "2026-12-04",
    "type": "daily",
