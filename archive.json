@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-06",
+ "latest": "2026-12-07",
  "reports": [
+  {
+   "date": "2026-12-07",
+   "type": "weekly",
+   "summary": {
+    "zh": "VibeCoding退潮、蘋果傳建代理商城",
+    "en": "Vibe coding faces reckoning; Apple eyes agent store"
+   }
+  },
   {
    "date": "2026-12-06",
    "type": "daily",

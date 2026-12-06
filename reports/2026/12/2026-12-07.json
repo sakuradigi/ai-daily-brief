@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-07",
+ "type": "weekly",
+ "weekly": {
+  "zh": "本週 AI 領域聚焦三大主軸：首先是前沿模型對基礎科學與密碼學的衝擊，OpenAI 與 Anthropic 接連在拓撲學及加密演算法提出震撼發現，加速產業轉向後量子密碼學；其次是 Coding Agent 工具生態大洗牌，從新語言與編譯器加速，到 Vibe-coding 新創面臨商業模式淘汰；最後是硬體供應鏈監管升級。本週最關鍵三件事：1. OpenAI 與 Anthropic 發布聯合聲明警告現行網路加密存在 AI 算力威脅漏洞；2. Astral 釋出 Python 高速型別檢查器 ty 1.0 並獲頂級實驗室採納；3. 黃仁勳赴美參議院就晶片走私漏洞出席 12 小時閉門聽證。",
+  "en": "This week in AI was defined by three major macro trends: frontier models breaking ground in theoretical science and cryptanalysis, triggering rapid moves toward post-quantum cryptography; the shakeout in agentic coding tools separating fragile wrappers from deep systems; and tightening hardware geopolitical scrutiny. The top three stories this week: 1. OpenAI and Anthropic issued a joint warning on frontier models finding vulnerabilities in modern network encryption; 2. Astral released ty 1.0, a 24x faster Python type checker adopted by OpenAI; 3. Jensen Huang testified in a 12-hour closed-door Senate hearing regarding AI chip supply chain leaks."
+ },
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "估值上億美元的 Vibe-coding 新創 Anything 宣布關閉 AI 應用建構器",
+      "en": "Vibe-coding startup Anything shuts down AI app builder a year after reaching $100M valuation"
+     },
+     "detail": {
+      "zh": "曾在上一輪融資獲得一億美元估值的 Anything 宣布關閉其核心產品 AI App Builder，並建議現有客戶全數遷移至競爭對手 Replit。這標誌著單純依賴提示詞生成全端應用的初階包裝層工具正遭遇嚴峻的用戶留存與商業化瓶頸，促使市場向兼具底層編譯與深度執行環境的平台靠攏。",
+      "en": "Anything, an AI app-building platform once valued at $100 million, has officially shut down its core builder and recommended users migrate to Replit. The move underscores the rapid commoditization of thin wrapper vibe-coding platforms as users demand complete runtime infrastructure rather than basic prompt-to-app scaffolds."
+     },
+     "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "tags": [
+      "VibeCoding",
+      "Startups",
+      "Replit"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "彭博揭露 Apple 正在秘密研發專屬於 AI Agent 的 App Store",
+      "en": "Apple reportedly planning a dedicated App Store for autonomous AI agents"
+     },
+     "detail": {
+      "zh": "知情人士透露 Apple 正在將 Siri 改造為具備自主執行能力的系統級 Agent，並可能進一步推出專屬應用商店以整合第三方 Agent 服務擴充套件。此舉意在透過類似 iOS App Store 的生態抽成模式鎖定未來代理人經濟，對獨立開發者而言將成為分發跨應用工作流的新標準入口。",
+      "en": "Reports suggest Apple is moving beyond upgrading Siri into an agentic assistant by building a dedicated App Store ecosystem specifically for third-party AI agents. If realized, this could establish the dominant discovery and monetization layer for autonomous workflows across macOS and iOS, shifting how developers package agent capabilities."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "tags": [
+      "Apple",
+      "Agent",
+      "AppStore"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 財務長坦承「30 億美元廣告預期年化營收」僅依據單日峰值推算",
+      "en": "OpenAI CFO reveals '$3B ad run rate' was annualized from a single day's metrics"
+     },
+     "detail": {
+      "zh": "社群流出的財務披露顯示，OpenAI 先前對外宣稱的 30 億美元年化廣告營收數據，實際僅是由單一特定日子的廣告流量乘以 365 天推算而來。這種誇張的外推算法引發技術社群與金融分析師對大模型廠商廣告變現真實能力與商業模式可持續性的強烈質疑。",
+      "en": "Leaked executive comments show OpenAI's previously cited $3 billion advertising run-rate was calculated simply by multiplying a single peak day's ad revenue by 365. The aggressive extrapolation casts serious doubt on the real traction of LLM-native ad monetization models among institutional investors and enterprise engineers."
+     },
+     "source": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "tags": [
+      "OpenAI",
+      "Monetization",
+      "Business"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Simon Willison 發表 Datasette Apps：在 SQLite 內建沙盒化自訂 Web 儀表板",
+      "en": "Simon Willison introduces Datasette Apps for sandboxed HTML/JS dashboard creation"
+     },
+     "detail": {
+      "zh": "Datasette Apps 讓開發者可以直接在 Datasette 實例內部運行 HTML 與 JavaScript 應用程式，並透過沙盒限制安全查詢附加的 SQLite 資料庫。這讓工程師無需搭建完整的 Node 或 Python 前端伺服器，即可快速將內部資料集打包成具備互動界面的資料視覺化工具。",
+      "en": "Datasette Apps allows developers to embed HTML and JavaScript applications directly inside Datasette, running within a sandbox with controlled query access to SQLite databases. It eliminates the need for separate web servers when constructing ad-hoc internal dashboards and bespoke exploratory data tools."
+     },
+     "source": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+     "tags": [
+      "Datasette",
+      "SQLite",
+      "DataViz"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Datasette Agent 正式亮相：專門解析 SQLite 資料結構的開源對話代理",
+      "en": "Datasette Agent released: an interactive AI assistant for exploratory SQLite analysis"
+     },
+     "detail": {
+      "zh": "Datasette Agent 能自主讀取 SQLite 資料綱要並透過自然語言輔助使用者進行多維度查詢，同時自動對接 Datasette Charts 外掛在遺漏數據區段插入標註解釋。該工具大幅降低探索未整理日誌與結構化資料庫的摩擦成本，並提供公開預覽實例供測試。",
+      "en": "Datasette Agent is an integrated AI assistant designed to explore and analyze SQLite databases via natural language, automatically annotating charts to explain data gaps. It bridges raw relational queries with automated visualization, drastically reducing triage time for arbitrary tabular datasets."
+     },
+     "source": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "tags": [
+      "Datasette",
+      "Agents",
+      "SQLite"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "LLM 介面反模式總結：工程師必看的 LLM UI Smells 與避坑指南",
+      "en": "LLM UI smells and how to avoid them: a practical anti-pattern guide"
+     },
+     "detail": {
+      "zh": "資深開發者歸納了一系列現行 AI 聊天介面常見的設計「壞味道」，包含過早遮蔽 Markdown 原始文字、缺乏串流取消邊界處理以及無效的停止生成按鈕狀態。文章為前端工程師提供了重構對話狀態機與提升回應互動回饋感的明確實踐規則。",
+      "en": "A comprehensive gist details widespread architectural and visual anti-patterns in modern LLM web clients, such as fragile markdown streaming and unhandled abort signals. It offers concrete engineering patterns to build resilient chat state machines and superior developer-facing prompt interfaces."
+     },
+     "source": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "tags": [
+      "UI/UX",
+      "Frontend",
+      "Engineering"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "開發者將 100 美元平價空拍機接入 Claude：實現全自主飛行與即時避障",
+      "en": "Developer bridges Claude to a $100 drone for fully autonomous visual piloting"
+     },
+     "detail": {
+      "zh": "獨立工程師透過 Python SDK 與串流視覺提示，讓 Claude 直接接管百元廉價無人機的即時飛行遙測與路徑決策。實驗展示了即使缺乏特化的具身機器人模型，頂尖多模態 LLM 也能透過低頻閉環反饋成功完成實體環境探索與任務導航。",
+      "en": "An engineer hooked up a budget drone to Claude using a lightweight Python interface, enabling the multimodal model to handle flight telemetry and visual navigation directly. The experiment illustrates that general-purpose frontier LLMs can manage real-world physical robotics tasks without specialized end-to-end embodiment weights."
+     },
+     "source": "https://oleksgorpynich.com/blog/claude-drone",
+     "tags": [
+      "Robotics",
+      "Claude",
+      "Hardware"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "datasette-llm 釋出 0.2a0：支援由命令列統一配置管理大模型 API 金鑰",
+      "en": "datasette-llm 0.2a0 brings native unified LLM key management to the CLI"
+     },
+     "detail": {
+      "zh": "新版本為 Datasette 增加了原生子指令支援，使用者在安裝 Datasette Agent 時可直接透過終端命令設定 OpenAI 等供應商的金鑰與推論參數。這項改進簡化了以 uv 或 Homebrew 安裝工具鏈時的相依路徑衝突，使本機資料分析管線的設定更加平滑。",
+      "en": "The datasette-llm 0.2a0 update integrates LLM management subcommands directly into Datasette, simplifying API key configuration for OpenAI and other providers. This removes environmental friction when installing packages via uv or Homebrew, streamlining the local setup for autonomous data pipelines."
+     },
+     "source": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "tags": [
+      "CLI",
+      "Datasette",
+      "DevOps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "「代理人記憶的苦澀教訓」：手工記憶架構將被原生算力與上下文擴展淘汰",
+      "en": "The Bitter Lesson for Agent Memory: engineered stores lose to compute scaling"
+     },
+     "detail": {
+      "zh": "研究文章指出，現行許多專為 AI Agent 設計的向量資料庫檢索與階層式記憶圖譜，實質上重複了 AI 歷史上的苦澀教訓。隨著上下文視窗持續放大與 KV-Cache 壓縮技術成熟，純粹依賴注意力機制與模型參數記憶的泛化架構，將全面壓倒人類手工設計的外部記憶模組。",
+      "en": "A provocative essay applies Rich Sutton's Bitter Lesson to LLM agent architectures, arguing that complex handcrafted hierarchical memory systems and vector RAG pipelines are bound to fail. As context lengths explode and native inference compute scales, brute-force raw context and internal attention mechanisms reliably outperform human-designed memory structures."
+     },
+     "source": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "tags": [
+      "Agents",
+      "Memory",
+      "Architecture"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Stanford 提出 Plato's Key：僅憑旋轉與尺度變換即可直接跨模型共享特徵表徵",
+      "en": "Stanford's Plato's Key enables LLMs to reuse internal representations via simple rotation"
+     },
+     "detail": {
+      "zh": "Hazy Research 團隊展示了一種幾何對齊技術，僅需對隱藏狀態進行正交旋轉與全域縮放，即可讓一個 LLM 直接解讀另一個結構不同模型的特徵表徵。該研究揭示了前沿大模型可能在幾何空間中收斂至同一種「柏拉圖表徵」，為極端輕量化的跨模型推論與特徵遷移開拓了全新路徑。",
+      "en": "Researchers at Stanford's Hazy Research discovered that a simple rotation and global scale allow one LLM to interpret and reuse internal representations from a completely different model. This provides empirical evidence that modern models converge on a shared geometric latent structure, offering new mechanisms for cross-model speculative decoding and transfer learning."
+     },
+     "source": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+     "tags": [
+      "Stanford",
+      "MechanisticInterpretability",
+      "DeepLearning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "巴西司法機構向 Google 開罰：要求對 YouTube 上猖獗的「AI 假醫師」負責",
+      "en": "Brazil hits Google with legal fines over fraudulent AI-generated doctors on YouTube"
+     },
+     "detail": {
+      "zh": "巴西監管機構正式向 Google 發出處分通知，針對 YouTube 平台上大量散播未經證實醫療建議與偽造處方的生成式 AI 虛擬醫師頻道求償。此案標誌著全球監管機關不再將深度偽造視為單純的言論爭議，而是開始追究影音分發平台的演算法推廣連帶法律責任。",
+      "en": "Brazilian authorities have taken legal action against Google, demanding financial damages over the prevalence of deepfaked AI medical professionals dispensing dangerous medical advice on YouTube. The enforcement represents a tightening regulatory posture that holds hosting platforms strictly accountable for algorithmic distribution of synthetic authority figures."
+     },
+     "source": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "tags": [
+      "Regulation",
+      "Google",
+      "Deepfake"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "美司法部長公開為 NVIDIA 辯護：認定其供應鏈並未構成違法出口走私",
+      "en": "US Attorney General Todd Blanche defends Nvidia against chip export violation claims"
+     },
+     "detail": {
+      "zh": "在黃仁勳出席參議院高壓聽證會後，美國司法部長親上各大週日政論節目公開表示，司法部經初步審查後並未發現 NVIDIA 本身存在蓄意違反晶片管制法規的犯罪事證。此番表態暫時緩解了市場對於白宮可能對晶片巨頭施加刑事制裁的擔憂。",
+      "en": "Following rigorous Senate hearings on semiconductor supply chain leaks, the U.S. Attorney General stated on Sunday news shows that Nvidia has not committed any criminal export violations. The intervention calms immediate enterprise fears of imminent punitive regulatory sanctions against the leading AI hardware vendor."
+     },
+     "source": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "tags": [
+      "Nvidia",
+      "Hardware",
+      "Policy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "實驗測試 Claude 代理人在暗網購買違禁品的能力，揭示出嚴重的合規越獄漏洞",
+      "en": "Researchers test autonomous Claude agents navigating the dark web, exposing severe guardrail bypasses"
+     },
+     "source": "https://ghollbeck.github.io/claude-coke-blog/"
+    },
+    {
+     "headline": {
+      "zh": "YouTube 宣布取消純 AI 生成音樂的版稅分潤資格，並升級聲音肖像權偵測機制",
+      "en": "YouTube strips monetization from fully AI-generated music and debuts synthetic voice detection"
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+     "headline": {
+      "zh": "AI 檢測工具 Pangram 執行長坦言自研模型絕非萬無一失，呼籲外界切勿盲信檢測分數",
+      "en": "Pangram CEO acknowledges AI detectors are not infallible, warning against blind reliance"
+     },
+     "source": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+     "headline": {
+      "zh": "StudyBolt 整合型 AI 學習工具平台正式上線，聚合主流解題與筆記推論功能",
+      "en": "StudyBolt launches as an all-in-one AI learning suite consolidating study tools"
+     },
+     "source": "https://studybolt.ai/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-07T07:02+08:00"
+}
