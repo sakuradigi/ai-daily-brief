@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-09",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Anthropic 更新使用政策，全面禁止使用 Claude 破解密碼學",
+      "en": "Anthropic Updates Usage Policy to Ban Claude from Cryptanalysis Research"
+     },
+     "detail": {
+      "zh": "Anthropic 宣布將禁止使用者利用 Claude 開發破解常見加密演算法的方法或解密其數學基礎。社群與學界對此強烈反彈，密碼學研究者指出該限制將阻礙正向防禦性安全審查；同時也引發外界對最新前沿模型破譯能力的關注。",
+      "en": "Anthropic has updated its usage policy to prohibit using Claude to break widely used cryptography or solve foundational mathematical problems underlying encryption. The ban sparked immediate pushback from cryptography researchers arguing it harms defensive security audits, while hinting at frontier models' emerging mathematical capabilities."
+     },
+     "source": "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "Cybersecurity",
+      "Cryptography",
+      "Policy"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Cohere 發布 Transcribe 2 開源語音模型，社群火速實現 WebAssembly 瀏覽器端推論",
+      "en": "Cohere Drops Open-Weight Transcribe 2; Community Ports Nano Variant to In-Browser WebAssembly"
+     },
+     "detail": {
+      "zh": "Cohere 以 Apache 2.0 授權釋出 Transcribe 2 語音辨識家族，包含 4.32GB 完整版及 933MB 的 Nano 版本。獨立開發者隨即透過 4-bit 量化將 Nano 版壓縮至 ~290MB，成功以 ONNX 與 WebAssembly 實現零伺服器、純本機端瀏覽器即時逐字稿推論。",
+      "en": "Cohere released Transcribe 2 under Apache 2.0, featuring full (4.32GB) and Nano (933MB) variants with high OpenASR leaderboard scores. Independent developers quickly 4-bit quantized the Nano model down to ~290MB to run live real-time speech-to-text entirely in-browser via ONNX and WebAssembly."
+     },
+     "source": "https://cohere.com/blog/transcribe-2",
+     "tags": [
+      "Cohere",
+      "Speech-to-Text",
+      "Open-Source",
+      "WebAssembly",
+      "Edge AI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 發表 Nano Banana 3：支援圖層與非破壞性編輯的新一代圖像模型",
+      "en": "Google Unveils Nano Banana 3 with Native Layer Support and Precise Creative Control"
+     },
+     "detail": {
+      "zh": "Google DeepMind 發表 Nano Banana 3，整合進 Gemini 生態系。新模型原生支援透明度、物件圖層分離與風格自訂，主打多輪連續引導下的非破壞性微調，試圖將生成式繪圖直接推向專業 UI/平面設計工作流。",
+      "en": "Google DeepMind announced Nano Banana 3, integrating it into the Gemini app. The model introduces native layer separation, transparency, and custom style matching, enabling iterative, non-destructive multi-turn editing targeted at bridging generative art with professional graphics workflows."
+     },
+     "source": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "tags": [
+      "Google",
+      "DeepMind",
+      "Image Generation",
+      "Gemini",
+      "Multimodal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Earshot 與 Transcribe 2 實裝：純前端執行語音轉文字範本釋出",
+      "en": "Earshot: Fully Local, In-Browser Speech-to-Text via Quantized Cohere Model"
+     },
+     "detail": {
+      "zh": "Simon Willison 介紹了社群基於 Cohere Transcribe 2 Nano 打造的開源展示專案 Earshot。透過 ONNX Runtime Web，使用者語音完全不需要離開本機設備即可在瀏覽器內產生即時轉錄，大幅降低邊緣音訊產品的建構門檻。",
+      "en": "Simon Willison highlighted Earshot, a community project utilizing a 4-bit quantized Cohere Transcribe 2 Nano model. By running ONNX Runtime Web, audio never leaves the client device, demonstrating practical edge STT without backend infrastructure costs."
+     },
+     "source": "https://simonwillison.net/2026/Dec/8/earshot/",
+     "tags": [
+      "Audio",
+      "ONNX",
+      "Local LLM",
+      "Developer Tools"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "datasette-llm 0.3a0 發布：支援細粒度模型權限控制與稽核歷史",
+      "en": "datasette-llm 0.3a0 Released with Model Governance and Audit Logging"
+     },
+     "detail": {
+      "zh": "Datasette LLM 外掛更新至 0.3a0，新增 `manage-llm-models` 權限機制，允許管理者在後台設定各項任務的預設模型與白名單，所有設定變更皆寫入內部資料庫並保留稽核日誌，便於多租戶與內部資料平台控管 API 開銷。",
+      "en": "The datasette-llm plugin reached 0.3a0, adding a manage-llm-models permission allowing administrators to configure default and allowlisted models per task. Changes are persisted in the internal DB with full audit history for enterprise usage control."
+     },
+     "source": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+     "tags": [
+      "Datasette",
+      "Tooling",
+      "Model Management",
+      "Python"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "SPECTER3 論文嵌入模型登陸 Hugging Face，專攻科研文獻與專利檢索",
+      "en": "SPECTER3 Released on Hugging Face for Scientific Search and Patent Retrieval"
+     },
+     "detail": {
+      "zh": "AllenAI 在 Hugging Face 發布了 SPECTER3 嵌入模型，專為學術論文全文、引文網絡及專利檢索最佳化。在密集度極高的科學文本相似度比對與語意召回任務上，顯著優於通用稠密檢索向量模型。",
+      "en": "AllenAI published SPECTER3 on Hugging Face, optimized specifically for scientific literature and patent retrieval. The embeddings significantly outperform general-purpose dense retrievers on dense citation graph matching and scientific document similarity."
+     },
+     "source": "https://huggingface.co/blog/allenai/specter3",
+     "tags": [
+      "Hugging Face",
+      "AllenAI",
+      "Embeddings",
+      "RAG",
+      "Search"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "GitHub 推出 Copilot Fusion：以三分之一成本挑戰頂級 Coding Agent",
+      "en": "GitHub Announces Copilot Fusion: Top-Tier Coding Agent Performance at 1/3 the Cost"
+     },
+     "detail": {
+      "zh": "GitHub 正式發表 Copilot Fusion 架構，結合多階段推論調度與專用代理人技術。官方基準測試顯示其在編程代理評測中名列前茅，同時將每項任務的 token 消耗與推論成本壓低至現有方案的三分之一。",
+      "en": "GitHub announced Copilot Fusion, an agentic coding framework optimizing multi-stage reasoning and task delegation. GitHub claims #1 performance across agent benchmarks while reducing token expenditure and operational costs to one-third of existing solutions."
+     },
+     "source": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "tags": [
+      "GitHub",
+      "Copilot",
+      "Coding Agent",
+      "Developer Tools"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Canva 推出跨平台 AI 代理「Cora」，涵蓋全套視覺排版排程",
+      "en": "Canva Launches 'Cora', an End-to-End Generative Design Agent"
+     },
+     "detail": {
+      "zh": "Canva 推出全方位 AI Agent「Cora」，能深入調用投影片、文件、表單、社群圖像與剪輯等多種格式工具。使用者只需提出高階企劃需求，Cora 即可跨軟體模組自動排版與整合多媒體資產。",
+      "en": "Canva introduced Cora, an AI design agent that operates natively across presentations, docs, social posts, and video formats. Cora executes complex multi-step creative briefs autonomously across the entire Canva tool suite."
+     },
+     "source": "https://theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+     "tags": [
+      "Canva",
+      "AI Agents",
+      "Design",
+      "Generative AI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Nothing 跨足 AI 硬體：推出售價 $199 美元的 Ear Note 錄音耳機",
+      "en": "Nothing Enters AI Hardware with $199 'Ear Note' Meeting-Recording Earbuds"
+     },
+     "detail": {
+      "zh": "Nothing 發表定價 199 美元的 Ear Note 耳機，主打會議側錄、即時摘要與任務追蹤。與外掛式錄音卡片不同，Nothing 選擇日常隨身配戴的耳機型態切入 AI 輔助生產力市場。",
+      "en": "Nothing unveiled the $199 Ear Note earbuds designed for hardware-level meeting capture, live transcription, and action-item generation, leveraging everyday wearable form factors rather than standalone recording cards."
+     },
+     "source": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+     "tags": [
+      "Nothing",
+      "Hardware",
+      "Audio",
+      "Productivity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "ADMs：引入「特權前瞻」評估行動偏好，提升電腦操作代理任務成功率",
+      "en": "Action Decision Models (ADMs) Boost Computer-Use Agents via Privileged Lookahead"
+     },
+     "detail": {
+      "zh": "新研究提出行動決策模型（ADM），透過教師模型進行特權前瞻模擬候選操作的延續性，讓學生模型僅依目前狀態即能判斷步驟優劣。在三大網頁操作基準測試上，成功率提升超過 5%，為 GUI 代理的測試期算力擴展（Test-Time Scaling）提供新思路。",
+      "en": "A new paper introduces Action Decision Models (ADMs), where a privileged-lookahead teacher ranks prospective action continuations, training a student model to select optimal actions directly. ADMs improved task success by over 5% across three web benchmarks, providing a clean test-time scaling signal for computer-use agents."
+     },
+     "source": "https://arxiv.org/abs/2612.11711v1",
+     "tags": [
+      "Computer Use",
+      "Agents",
+      "Reinforcement Learning",
+      "arXiv"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Armil 架構：實現 AI 基礎設施在閉環中的可驗證遞迴自我優化",
+      "en": "Armil: Verifiable Recursive Self-Improvement for AI Infrastructure Runtimes"
+     },
+     "detail": {
+      "zh": "LLM 雖能編寫與優化自身底層 kernel，但易因隱性數值精度誤差累積而劣化。研究團隊提出 Armil 框架，建立嚴格的數值驗證防護網，確保自託管優化器在遞迴加速底層執行環境時不會引入靜態錯誤，推動可驗證的自我進化系統。",
+      "en": "Armil introduces a verifiable recursive self-improvement framework preventing numeric corruption when LLMs optimize their own compilation runtimes and kernels. Rigorous step-wise correctness checks ensure self-hosted code engines achieve acceleration without silent precision degradation."
+     },
+     "source": "https://arxiv.org/abs/2612.11567v1",
+     "tags": [
+      "Self-Improvement",
+      "Compilers",
+      "Systems",
+      "arXiv"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "CalKV 研究：揭示 KV 快取壓縮中跨層聯合校準的必要性",
+      "en": "CalKV Analysis: Why Learned KV-Cache Compensation Demands Multi-Layer Calibration"
+     },
+     "detail": {
+      "zh": "針對 Transformer 鍵值（KV）快取丟棄標記後的壓縮損失問題，論文《What Learned KV-Cache Compensation Actually Repairs》指出，逐層單獨補償毫無效果；唯有將所有被壓縮層與全量模型的預測進行聯合校準（如 CalKV），才能有效彌補長上下文損失。",
+      "en": "Investigating KV-cache pruning, researchers found that layer-by-layer learned compensations yield zero empirical gain. The proposed CalKV framework shows that compact token approximations only recover context fidelity when calibrated jointly across all compressed layers against full-model predictions."
+     },
+     "source": "https://arxiv.org/abs/2612.11620v1",
+     "tags": [
+      "KV Cache",
+      "Inference Efficiency",
+      "Transformers",
+      "arXiv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "美國司法部起訴涉嫌走私 NVIDIA 晶片至中國之走私網路",
+      "en": "US DOJ Unseals Indictment Over Smuggling Nvidia AI Chips to Megaspeed"
+     },
+     "detail": {
+      "zh": "美國司法部解密起訴書，指控三名男子涉嫌違反出口管制，透過空殼公司將高階 NVIDIA AI 晶片非法轉運給 Megaspeed 等中國企業。此案牽動美中晶片管制審查力道，硬體雲端供應鏈合規風險再度升高。",
+      "en": "The US DOJ unsealed an indictment charging three individuals with conspiring to smuggle advanced Nvidia GPUs to Chinese firm Megaspeed in violation of export controls. The legal action signals heightened scrutiny over intermediary hardware supply chains."
+     },
+     "source": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "tags": [
+      "Nvidia",
+      "Hardware",
+      "Export Controls",
+      "DOJ"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "紐約時報控告 SpaceX：指控 Grok 未經授權抓取即時新聞進行訓練",
+      "en": "The New York Times Sues SpaceX Over Grok's Real-Time News Ingestion"
+     },
+     "detail": {
+      "zh": "紐約時報在舊金山聯邦法院提起版權訴訟，指控 Elon Musk 旗下的 SpaceX 與 xAI 濫用其新聞資料庫訓練聊天機器人 Grok，並指控 Grok 在即時摘要功能中逐字或高度重現付費報導內容，要求法院判令賠償並銷毀相關模型資料。",
+      "en": "The New York Times filed a copyright infringement suit against SpaceX and xAI, alleging Grok unlawfully digested news reporting for training and reconstructs copyrighted breaking stories in real-time. NYT is demanding financial damages and destruction of affected models."
+     },
+     "source": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "tags": [
+      "Copyright",
+      "Grok",
+      "Lawsuit",
+      "xAI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "NVIDIA、微軟與 OpenAI 聯手推動跨平台 AI Agent 互通標準",
+      "en": "Nvidia, Microsoft, and OpenAI Partner on Cross-Platform Agent Interoperability"
+     },
+     "detail": {
+      "zh": "NVIDIA、微軟、OpenAI 與 Notion 共同宣布支持名為「可互通上下文」（Interoperable Context）的開放標準。該規範旨在讓不同框架下的 AI 代理能夠無縫共享任務指令、外掛程式與狀態記憶，防止生態陷入單一供應商鎖定。",
+      "en": "OpenAI, Nvidia, Microsoft, and Notion committed to shared 'Interoperable Context' specifications designed to interchange skills, plugins, and execution contexts across distinct AI agent platforms, aiming to reduce ecosystem fragmentation."
+     },
+     "source": "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "tags": [
+      "Interoperability",
+      "Agents",
+      "OpenAI",
+      "Microsoft",
+      "Standards"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "Hugging Face 宣布 Hub 全面支援後量子密碼學（PQC）SSH 金鑰驗證。",
+      "en": "Hugging Face Hub rolls out support for post-quantum SSH key authentication."
+     },
+     "source": "https://huggingface.co/blog/ssh-post-quantum"
+    },
+    {
+     "headline": {
+      "zh": "Tidal 宣布清除平台上 2,900 萬首無人收聽的低質 AI 生成歌曲。",
+      "en": "Tidal purges 29 million zero-listen AI-generated spam tracks from its streaming catalog."
+     },
+     "source": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+    },
+    {
+     "headline": {
+      "zh": "紐約市公立學校系統全面關閉 Google 搜尋內的 AI 生成摘要功能。",
+      "en": "NYC Public Schools disable Google Search AI Overviews across school networks."
+     },
+     "source": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
+    },
+    {
+     "headline": {
+      "zh": "遊戲發行商 Paradox 承認在《十字軍之王 3》文案中使用未標註的 AI 生成內容。",
+      "en": "Paradox admits to undisclosed AI writing in Crusader Kings 3 following community backlash."
+     },
+     "source": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+    },
+    {
+     "headline": {
+      "zh": "社群發現 Claude 網頁版在組裝 Bug 報告時會暗中消耗使用者的自有 Token 配額。",
+      "en": "Users discover Claude burns customer tokens while compiling internal bug report payloads."
+     },
+     "source": "https://twitter.com/game00dev/status/2129709935953076495"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-09T07:02+08:00"
+}

@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-07",
+ "latest": "2026-12-09",
  "reports": [
+  {
+   "date": "2026-12-09",
+   "type": "daily",
+   "summary": {
+    "zh": "Anthropic 禁 Claude 破譯密碼學引爭議，Cohere 與開源社群推輕量即時語音辨識",
+    "en": "Anthropic restricts Claude for cryptanalysis, while Cohere and the open-source community push browser-ready speech-to-text"
+   }
+  },
   {
    "date": "2026-12-07",
    "type": "weekly",
