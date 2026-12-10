@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-11",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "WeightSpace Labs 發表 Theta：直接在神經網路權重上訓練的基礎模型",
+      "en": "WeightSpace Labs introduces Theta, a foundation model trained directly on neural network weights"
+     },
+     "detail": {
+      "zh": "跳脫對 token 序列或多模態數據建模的傳統思維，Theta 直接將模型參數空間作為訓練集。此研究開創了權重空間直接編輯、超參數預測與全新合成權重生成機制，為 Meta-Learning 開闢全新路徑。",
+      "en": "Moving beyond token sequences and standard multimodal tokens, Theta trains directly on the parameter space of neural networks. This paradigm enables direct weight editing, hyperparameter optimization, and parameter generation, introducing a new foundation for meta-learning."
+     },
+     "source": "https://weightspacelabs.ai/theta/",
+     "tags": [
+      "Foundation Models",
+      "Meta-Learning",
+      "Research"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "阿里釋出 Qwen-SVG：專精向量代碼生成的開源模型與資料流程",
+      "en": "Alibaba open-sources Qwen-SVG, a model and pipeline dedicated to vector graphics code generation"
+     },
+     "detail": {
+      "zh": "Qwen 團隊正式釋出 Qwen-SVG 專案，針對 SVG 階層語法與精準視覺渲染深度優化。該模型讓 LLM 能直接輸出結構乾淨、高解析度且相容於網頁 DOM 操作的原生向量代碼，顯著加速前端設計自動化。",
+      "en": "The Qwen team released Qwen-SVG, optimized specifically for SVG syntax and deterministic visual rendering. The model generates clean, DOM-operable vector code without raster artifacts, significantly reducing the friction of front-end UI automation."
+     },
+     "source": "https://github.com/QwenLM/Qwen-SVG",
+     "tags": [
+      "Open Source",
+      "Code Generation",
+      "SVG"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 發表 Gemini Transcribe 1：高強健音訊轉錄模型原生整合進 Gemini",
+      "en": "Google unveils Gemini Transcribe 1 with high accuracy for real-world audio"
+     },
+     "detail": {
+      "zh": "Google DeepMind 發表專門應對真實嘈雜環境的語音轉錄模型，支援即時串流並允許開發者注入多達 1,000 個自訂專業術語。該技術已直接內建至 Gemini 應用程式與 Workspace API 中。",
+      "en": "Google DeepMind rolled out robust audio transcription models designed to withstand harsh acoustic environments, allowing developers to supply up to 1,000 custom domain keywords. The model is already integrated into the Gemini app and developer endpoints."
+     },
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "tags": [
+      "Speech Recognition",
+      "Audio",
+      "Google"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Meta 開源 Universal Brain Model：以單一 Encoder 統一五大腦機介面設備",
+      "en": "Meta open-sources Universal Brain Model unifying five brain-computer interfaces"
+     },
+     "detail": {
+      "zh": "Meta 釋出使用 11.3 萬小時神經數據預訓練的跨設備編碼器，能統一處理包含侵入式與非侵入式的多種神經訊號。這為 BCI 開發者提供跨硬體的通用預訓練表徵，大幅降低腦波下游應用的標記門檻。",
+      "en": "Meta released a pre-trained encoder trained on 113,000 hours of neural data, capable of parsing signals across five different invasive and non-invasive BCI devices. It provides developers with universal neural representations without device-specific retraining."
+     },
+     "source": "https://github.com/facebookresearch/universal-brain",
+     "tags": [
+      "BCI",
+      "Open Source",
+      "Meta"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Datasette 支援本機 LLM：透過 uvx 單行指令即可啟動 llama-server 本地分析資料",
+      "en": "Datasette integrates llama-server to run local LLMs on data via a single uvx command"
+     },
+     "detail": {
+      "zh": "Simon Willison 推出 datasette-llama-server 外掛，直接打包 llama.cpp 編譯執行檔。開發者只需一行指令即可在 macOS 本地端掛載 Qwen 等開源 GGUF 權重，全程不連外網即可透過自然語言進行 SQLite 查詢與看板構建。",
+      "en": "Simon Willison shipped datasette-llama-server, bundling llama.cpp binaries into Datasette plugins. Mac developers can spin up a fully local data exploration workflow with GGUF models like Qwen using a single uvx command without exposing sensitive databases externally."
+     },
+     "source": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+     "tags": [
+      "Local LLM",
+      "SQLite",
+      "Developer Tools"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Grafana 發表專用於可觀測性（Observability）的開源權重決策模型",
+      "en": "Grafana Labs releases specialized open-weight models for observability"
+     },
+     "detail": {
+      "zh": "Grafana Labs 釋出針對遙測數據（Metrics, Logs, Traces）深度微調的開源權重模型，專為故障分類與根本原因分析打造。團隊可在自有基礎設施直接本地部署，避免系統監控機敏數據外洩給第三方 API。",
+      "en": "Grafana Labs introduced open-weight models fine-tuned specifically for telemetry triage, anomaly classification, and automated root-cause analysis. SRE teams can host them on-premise to keep infrastructure operational logs entirely private."
+     },
+     "source": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+     "tags": [
+      "DevOps",
+      "Observability",
+      "Open Weights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Anthropic 推出 Explore 平台：打造 Claude Artifacts 應用分享市集",
+      "en": "Anthropic launches Explore, a shared directory and app store for Claude Artifacts"
+     },
+     "detail": {
+      "zh": "Anthropic 正式推出 Explore 頁面，使用者可探索社群精選的 Artifacts，企業內部團隊也可互相共享、複製並二次開發生成的互動式應用程式，使 Artifacts 進一步演進為輕量級微應用發布平台。",
+      "en": "Anthropic rolled out Explore, transforming Claude Artifacts into a discoverable hub. Developers and enterprise workspaces can now publish, fork, and reuse interactive mini-apps and utility dashboards generated during conversational sessions."
+     },
+     "source": "https://claude.com/resources/articles/explore-artifacts",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "Productivity"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Chrome 內建 Gemini 支援自動套用儲存技能與自訂參考資料",
+      "en": "Gemini in Chrome can now automatically trigger saved user skills and reference docs"
+     },
+     "detail": {
+      "zh": "Google 升級 Chrome 瀏覽器內的 Gemini 自動化能力。使用者能以自然語言自定義特定網頁任務流程，並綁定專屬知識庫文件，讓 Gemini 在瀏覽相符情境時自動執行既定自動化動作。",
+      "en": "Google enhanced Gemini in Chrome with automated custom skill execution. Users can define multi-step browser skills using plain text and attach reference docs, prompting the browser agent to trigger actions automatically on relevant web pages."
+     },
+     "source": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "tags": [
+      "Chrome",
+      "Agent",
+      "Automation"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 擴大 Google AI Ultra 方案：支援相容的第三方 Coding Agents 配額",
+      "en": "Google expands AI Ultra subscription benefits to eligible third-party coding agents"
+     },
+     "detail": {
+      "zh": "Google 宣布將高階 AI Ultra 訂閱的旗艦模型配額開放至合規的自主編程代理工具。這讓工程師在高頻呼叫與長上下文除錯環境下，能有效以單一定額訂閱替代昂貴的 Token 計費 API。",
+      "en": "Google enabled AI Ultra subscribers to route their flagship model allowances directly into certified autonomous coding agents, significantly lowering API overhead for developers running persistent, high-token agentic loops."
+     },
+     "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "tags": [
+      "Developer Tools",
+      "Coding Agents",
+      "Google"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OmniSyntax：無需對齊訓練，以可執行程式碼作為多模態統一表徵",
+      "en": "OmniSyntax introduces executable code as a unified multimodal representation without alignment"
+     },
+     "detail": {
+      "zh": "該研究提出一種 Training-Free 架構，將圖像、音訊、3D 掃描及機器人環境透過 Coding Agent 逆向轉換為可執行程式。下游客服與推理代理只需直接閱讀與執行程式碼即可完成跨模態任務，免除為各模態獨立設計 Encoder 的繁複流程。",
+      "en": "OmniSyntax proposes a training-free framework where visual, acoustic, 3D, and robotic scenes are translated into executable code by a reconstructor agent. Downstream reasoning models parse this code directly to solve complex multimodal queries without dedicated encoders."
+     },
+     "source": "https://arxiv.org/abs/2612.15424v1",
+     "tags": [
+      "Multimodal",
+      "Code Generation",
+      "arXiv"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "推論期適應研究：模型能否在無純量回饋下「僅從失敗經驗中自我修正」？",
+      "en": "Research tests whether LLMs can learn purely from failure signals during test-time training"
+     },
+     "detail": {
+      "zh": "測試期訓練（Test-Time Training, TTT）過往仰賴精細的連續獎勵訊號。本論文深入探討當環境僅提供二元是非或純粹的錯誤反饋時，模型推論期參數更新的極限與收斂邊界，對真實世界的離線自治代理具高度參考價值。",
+      "en": "Test-time training typically demands dense scalar rewards for gradient ascent. This paper investigates whether models can adapt parameter weights on-the-fly when provided only binary failure signals, mapping the feasibility bounds for real-world autonomous systems."
+     },
+     "source": "https://arxiv.org/abs/2612.15433v1",
+     "tags": [
+      "Test-Time Training",
+      "Reinforcement Learning",
+      "arXiv"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "美眾議院新法案草案擬對開源模型祭出 KYC 實名審查與權重發布限制",
+      "en": "Two US House bills propose mandatory KYC checks and potential bans on open-weight AI"
+     },
+     "detail": {
+      "zh": "美國國會草擬法案計畫對前沿開放權重模型設立嚴苛防護欄，要求發布平台對下載者實施嚴格 KYC，甚至在特定算力規模下強制禁止公開權重。此舉在開源開發者與學界引發極大反彈與合規疑慮。",
+      "en": "Draft legislation circulating in the US House targets open-weight models with mandatory identity verification and weight distribution prohibitions past safety thresholds. The proposal has caused widespread concern across the open-source community regarding developer autonomy."
+     },
+     "source": "https://twitter.com/superalesha/status/2130956967006908910",
+     "tags": [
+      "Regulation",
+      "Open Source Policy",
+      "Governance"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "防堵晶片違規轉移：Nvidia 宣布維持雲端系統所有權，黃仁勳象徵性減薪至 1 美元",
+      "en": "Nvidia retains cloud hardware ownership to curb chip diversion; Jensen Huang cuts base pay to $1"
+     },
+     "detail": {
+      "zh": "為平息國會對晶片走私的疑慮，Nvidia 在聽證會中宣布將調整交付政策，直接持有供應給區域雲端業者的伺服器所有權以落實硬體遙測監管；同時監管文件顯示執行長黃仁勳本年度剩餘本薪降至 1 美元。",
+      "en": "Responding to congressional scrutiny over chip smuggling, Nvidia announced it will retain legal ownership of compute systems supplied to regional cloud providers to enforce export compliance. An 8-K filing also disclosed CEO Jensen Huang's base salary will drop to $1 for the fiscal year."
+     },
+     "source": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "tags": [
+      "Nvidia",
+      "Hardware",
+      "Geopolitics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "英國 AISI 評測顯示，Kimi K3.1 Pro 在最新國家級網路安全攻防靶場的表現已逼近 Claude Mythos 5 水平。",
+      "en": "UK AISI reports Kimi K3.1 Pro demonstrates cyber capabilities comparable to Claude Mythos 5 on standardized security ranges."
+     },
+     "source": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "headline": {
+      "zh": "市場傳聞中國 AI 獨角獸 DeepSeek 正考慮籌劃在上海以 2,500 億美元高估值進行首次公開募股（IPO）。",
+      "en": "DeepSeek is reportedly preparing for a Shanghai IPO targeting a valuation of roughly $250 billion."
+     },
+     "source": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+    },
+    {
+     "headline": {
+      "zh": "Earshot 實現瀏覽器端離線語音轉文字：經 4-bit 量化後 ONNX 模型體積縮減至僅 290MB。",
+      "en": "Earshot brings real-time local transcription to web browsers by quantizing Cohere Transcript 2 Nano into a 290MB 4-bit ONNX package."
+     },
+     "source": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+     "headline": {
+      "zh": "受 Nvidia 硬體交付緊縮與緊縮政策影響，雲端設施商 Nscale 宣布暫停為 Anthropic 建置專用資料中心。",
+      "en": "Nscale halts construction on a dedicated Anthropic data center facility amid Nvidia hardware allocation constraints."
+     },
+     "source": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-11T07:02+08:00"
+}

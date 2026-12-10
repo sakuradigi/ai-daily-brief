@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-09",
+ "latest": "2026-12-11",
  "reports": [
+  {
+   "date": "2026-12-11",
+   "type": "daily",
+   "summary": {
+    "zh": "Theta 探索權重模型新範式，開源生態面臨嚴格監管壓力",
+    "en": "Weight-space models emerge as open-source AI faces tightening regulatory scrutiny."
+   }
+  },
   {
    "date": "2026-12-09",
    "type": "daily",
