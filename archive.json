@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-11",
+ "latest": "2026-12-13",
  "reports": [
+  {
+   "date": "2026-12-13",
+   "type": "daily",
+   "summary": {
+    "zh": "GPT-6.3 Astra登場、orjson爆嚴重漏洞",
+    "en": "GPT-6.3 Astra launched; critical flaw hits orjson"
+   }
+  },
   {
    "date": "2026-12-11",
    "type": "daily",

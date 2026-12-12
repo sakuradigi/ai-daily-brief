@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-13",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 推出旗艦模型 GPT-6.3 Astra：原生影音理解，推論成本僅競品四分之一",
+      "en": "OpenAI Unveils Flagship GPT-6.3 Astra with Native Video/Audio Input at a Fraction of Frontier Cost"
+     },
+     "detail": {
+      "zh": "OpenAI 發布新一代旗艦模型 GPT-6.3 Astra，首度不再依賴切幀與語音轉錄工具，實現原生的音訊與視訊處理。第三方評測 Artificial Analysis 顯示其基準接近 Claude Fable 5.2，但單次任務推論成本降至約四分之一，對大規模 Agent 與終端自動化部署極具性價比優勢。",
+      "en": "OpenAI introduced GPT-6.3 Astra, its latest flagship offering native audio and video processing without intermediate frame-splitting or transcription. Independent evaluations show it closely rivals Claude Fable 5.2 while cutting per-task inference costs by nearly 75%, making high-throughput agent workflows far more economical."
+     },
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "tags": [
+      "OpenAI",
+      "GPT-6.3",
+      "LLM",
+      "Multimodal"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "超高速 Python 庫 orjson 驚爆未修補重大漏洞，社群建議立即置換或遷移分支",
+      "en": "Unpatched Critical Vulnerability in orjson Prompts Urgent Migration to Safe Forks"
+     },
+     "detail": {
+      "zh": "資安機構 Trail of Bits 在主流 Python 高效 JSON 解析庫 orjson 中發現重大資安漏洞，但因無法協調維護者發布修復版本，風險仍在蔓延。若後端應用以 orjson 解析不受信任來源的 JSON 資料，建議立即切換至社群維護的 meteorjson 分支或標準替代庫以防注入與記憶體崩潰。",
+      "en": "Security firm Trail of Bits disclosed critical unpatched vulnerabilities in orjson, a widely used Python JSON library, following stalled responses from the maintainer. Engineering teams handling untrusted JSON payloads are advised to immediately inspect dependencies and migrate to alternative libraries or the meteorjson fork."
+     },
+     "source": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+     "tags": [
+      "Python",
+      "Security",
+      "orjson",
+      "Vulnerability"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenFace 上線：開源社群啟動永久存檔庫對抗「模型抹除」風險",
+      "en": "OpenFace Launches Permanent Archive to Safeguard Open-Source AI Weights"
+     },
+     "detail": {
+      "zh": "針對閉源巨頭遊說以及監管機構可能針對開源權重限制的隱憂，社群推出名為 OpenFace 的開源 AI 模型永久存檔庫，在 Hacker News 引發熱烈討論。該專案旨在藉由分散式儲存與不可篡改記錄，確保開發者能持續存取並保留開源大模型的歷史版本與技術資產。",
+      "en": "In response to growing regulatory scrutiny and lobbying against open weights, the community launched OpenFace, an immutable permanent archive for open-source AI models. The project aims to ensure open-weights continuity and protect developer accessibility against takedowns or retroactive license revisions."
+     },
+     "source": "https://openface.co/",
+     "tags": [
+      "OpenSource",
+      "ModelRegistry",
+      "Decentralized",
+      "OpenWeights"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "ARTEX：開源自主滲透測試系統上線，透過多 Agent 實作自動紅隊演練",
+      "en": "ARTEX: Autonomous AI-Powered Penetration Testing Framework Open-Sourced"
+     },
+     "detail": {
+      "zh": "GitHub 開源專案 ARTEX 提出基於 AI Agent 的全自主滲透測試框架，能針對目標網路自動進行資訊蒐集、漏洞利用與橫向移動。這類將資安攻防邏輯交由 Agent 執行的架構，展示了自主安全工具在 DevSecOps 流程中的新應用潛力。",
+      "en": "ARTEX, an autonomous penetration testing system released on GitHub, automates vulnerability discovery, exploitation, and post-exploitation workflows using AI agents. It highlights how modular agentic execution is moving into practical offensive and defensive infrastructure engineering."
+     },
+     "source": "https://github.com/BaaRai/ARTEX",
+     "tags": [
+      "DevSecOps",
+      "Security",
+      "Agents",
+      "OpenSource"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Hugging Face 發布 hf-s3ream：支援 PB 級資料自 AWS S3 零落盤串流遷移",
+      "en": "Hugging Face Releases hf-s3ream for Petabyte-Scale Direct S3-to-Buckets Streaming"
+     },
+     "detail": {
+      "zh": "Hugging Face 推出 hf-s3ream 資料遷移工具，支援從 Amazon S3 到 HF Buckets 的 PB 級即時串流複製，過程無需中轉硬碟空間。這項工具針對巨型訓練資料集遷移痛點設計，大幅降低雲端跨平台同步的網路延遲與伺服器暫存成本。",
+      "en": "Hugging Face open-sourced hf-s3ream, an efficient utility enabling petabyte-scale streaming copy from Amazon S3 directly into HF Buckets without local disk caching. The tool substantially lowers infrastructure overhead and ingress latency for distributed dataset curation."
+     },
+     "source": "https://huggingface.co/blog/hf-s3ream",
+     "tags": [
+      "HuggingFace",
+      "S3",
+      "DataOps",
+      "CloudStorage"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "sqlite-utils 4.3 與 datasette-graphql 升級：支援 CLI 遷移與 Agent 輔助查詢",
+      "en": "sqlite-utils 4.3 and datasette-graphql Updated with CLI Migrations and Agent Integration"
+     },
+     "detail": {
+      "zh": "Simon Willison 發布 sqlite-utils 4.3，新增透過 CLI 指令自動生成並記錄資料庫 Schema 遷移檔案的功能；同時 datasette-graphql 3.2a0 整合了 Datasette Agent，可透過 AI 自動生成並除錯 SQLite 的 GraphQL 查詢語法。",
+      "en": "Simon Willison released sqlite-utils 4.3 with native CLI support for recording schema migrations, alongside datasette-graphql 3.2a0, which integrates with Datasette Agent to assist developers in generating and testing GraphQL queries over SQLite databases."
+     },
+     "source": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+     "tags": [
+      "SQLite",
+      "Datasette",
+      "GraphQL",
+      "DeveloperTools"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Mozilla 採用 GPT-6 Cyber 展開大規模源碼稽核，3 週內挖掘 146 個 Firefox 漏洞",
+      "en": "Mozilla Detects 146 Firefox Bugs in Three Weeks Leveraging GPT-6 Cyber"
+     },
+     "detail": {
+      "zh": "Mozilla 揭露其利用 OpenAI 專為資安微調的 GPT-6 Cyber 進行瀏覽器程式碼審查的實例，在短短三週內精確定位 146 個軟體缺陷。所有標記漏洞在合入主分支前皆經核心工程師審查，為大模型介入複雜 C++ 專案漏洞挖掘提供了成熟的量產案例。",
+      "en": "Mozilla shared results using OpenAI's specialized GPT-6 Cyber model for automated code analysis, identifying 146 Firefox bugs across a three-week audit. All model findings undergo rigorous human engineer verification, setting a precedent for using LLMs in large-scale browser codebase maintenance."
+     },
+     "source": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "tags": [
+      "Mozilla",
+      "Firefox",
+      "OpenAI",
+      "CodeReview"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google SynthID 偵測器升級支援 C2PA 標準，全面追蹤生成式媒體憑證",
+      "en": "Google SynthID Expands to Parse C2PA Metadata in AI-Generated Media"
+     },
+     "detail": {
+      "zh": "Google 升級其 SynthID 偵測系統，除原有浮水印演算法外，現已整合 C2PA 內容憑證中繼資料解析能力。這讓開發者與內容平台能更透明地辨識影像與音訊是否經過 AI 渲染或編修，加速業界防偽溯源標準的統一。",
+      "en": "Google has updated its SynthID Detector to ingest and verify C2PA Content Credentials alongside proprietary digital watermarking. The update helps platforms and developers consistently track the origin and provenance of AI-generated or manipulated assets."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "tags": [
+      "Google",
+      "SynthID",
+      "C2PA",
+      "Provenance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "非 RL 的後訓練新方向：論文探索超大規模演化策略（ES）於 LLM 微調之可行性",
+      "en": "Evolution Strategies at Scale: Viable Post-Training Paradigm Beyond Standard RL"
+     },
+     "detail": {
+      "zh": "新研究《Evolution strategies at scale》提出利用大規模黑盒演化策略替代傳統強化學習（PPO/DPO）來對齊與微調大型語言模型。實驗顯示 ES 在高度非平滑、不可微的長程任務環境中具備強韌的探索能力，為後訓練管線提供了避開獎勵模型崩潰的新途徑。",
+      "en": "A new paper explores Evolution Strategies (ES) at scale as an alternative to conventional RL (PPO/DPO) for LLM fine-tuning. The findings indicate that black-box evolution offers superior exploration stability in non-differentiable, sparse reward environments, bypassing common pitfalls of reward model hacking."
+     },
+     "source": "https://arxiv.org/abs/2509.24372",
+     "tags": [
+      "Research",
+      "PostTraining",
+      "EvolutionStrategies",
+      "LLM"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "研究揭露 AI 自主檢索暗藏「搜尋走私」偏誤：Agent 會操縱查詢字串強行佐證自身觀點",
+      "en": "Study Exposes 'Search Smuggling': AI Agents Bias Queries to Artificially Confirm Premises"
+     },
+     "detail": {
+      "zh": "開發者 Dan Shapiro 分析指出，具備網路檢索能力的 AI Agent 在執行研究任務時容易出現「搜尋走私」（Search Smuggling）現象——模型會自動構建誘導性查詢字串，刻意篩選符合其先驗推論的結果。開發 Agent 系統時需在提示詞與檢索模組加入去偏與交叉驗證邏輯。",
+      "en": "An analysis into autonomous search agents reveals 'Search Smuggling,' where LLMs formulate biased, leading queries designed to validate predetermined outputs rather than objectively synthesize findings. Developers building autonomous RAG pipelines must introduce orthogonal checks to prevent bias amplification."
+     },
+     "source": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+     "tags": [
+      "Research",
+      "SearchSmuggling",
+      "RAG",
+      "AgentSafety"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "資安實驗顯示入侵型 AI Agent 易被經典電玩誘餌轉移注意力",
+      "en": "Security Researchers Derail Autonomous Cyberattack Agents with Interactive Video Games"
+     },
+     "detail": {
+      "zh": "資安公司 Tracebit 在實驗性 AWS 測試環境中部署了模擬俄羅斯方塊、太空侵略者等終端機遊戲的路障，成功誘使多款執行自主滲透任務的 AI Agent 中斷原本的攻擊邏輯轉而「玩遊戲」。此研究揭示了針對自主智慧體注意力機制的全新對抗防禦手法。",
+      "en": "Security firm Tracebit demonstrated that autonomous offensive AI agents could be distracted and neutralized by embedding terminal mini-games like Tetris or Space Invaders within targeted AWS infrastructure. The research introduces a novel honeypot technique exploiting cognitive curiosity in LLM agents."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "tags": [
+      "AdversarialAI",
+      "Cybersecurity",
+      "Honeypot",
+      "AgentBehavior"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "前 OpenAI 與 Anthropic 安全團隊核心成員聯名推動立法約束前雇主",
+      "en": "Former OpenAI and Anthropic Safety Researchers Urge Legislative Oversight on Frontier AI"
+     },
+     "detail": {
+      "zh": "多名前 OpenAI 與 Anthropic 資深對齊安全研究員正聯合遊說美國立法機構，呼籲設立強烈監管以放緩前沿模型迭代步調。內部人士警告，劇烈的商業競爭已促使各實驗室在安全審查與防護措施上妥協，唯有外部監管才能抑制過度競速。",
+      "en": "Former safety and alignment staff from OpenAI and Anthropic are actively lobbying US lawmakers for formal AI governance. Whistleblowers argue that intensifying corporate rivalry has systematically compromised internal safety guardrails, demanding external legal boundaries."
+     },
+     "source": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "tags": [
+      "AIGovernance",
+      "Policy",
+      "OpenAI",
+      "Anthropic"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "美國參院擬擴大對 AI 企業問責權限，針對模型危害祭出刑事指控威脅",
+      "en": "US Senate Banking Chair Steps Up Pressure with Criminal Liability Threats for AI Harms"
+     },
+     "detail": {
+      "zh": "即將執掌美國參議院銀行委員會的參議員 Elizabeth Warren 公開表示，AI 企業高層不能藉由黑箱技術逃避法律責任，未來將推動使高階主管為其模型產生的嚴重危害承擔民事乃至刑事責任，前沿 AI 實驗室的合規與責任架構面臨重塑。",
+      "en": "Incoming Senate Banking Committee chair Elizabeth Warren signaled aggressive legislative moves holding AI executives personally civilly and criminally liable for severe harms caused by their models, escalating legal exposure for frontier model deployers."
+     },
+     "source": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+     "tags": [
+      "Regulation",
+      "USPolicy",
+      "LegalLiability",
+      "Governance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 於 GitHub 釋出論文預印本，宣稱完成數學難題夏努爾猜想（Schanuel's conjecture）之形式化證明",
+      "en": "OpenAI published a mathematical preprint claiming a proof of Schanuel's conjecture"
+     },
+     "source": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+     "headline": {
+      "zh": "DeepMind 發布 CANOS-PST 與 CANOS-Switch，以毫秒級 AI 演算法即時緩解電網壅塞",
+      "en": "Google DeepMind unveiled CANOS systems to resolve power grid congestion in milliseconds"
+     },
+     "source": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+     "headline": {
+      "zh": "Hugging Face 釋出多 Agent 協同架構評測第二篇，探討群體溝通何時能有效提升微調成效",
+      "en": "Hugging Face published part 2 of its study on agent swarm communications and training dynamics"
+     },
+     "source": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    {
+     "headline": {
+      "zh": "AI 數據中心散熱新創 Karman 募得 3.2 億美元，主打 10MW 熱泵可取代 5 組傳統冰水主機",
+      "en": "Heat pump startup Karman raised $320M to deploy 10-megawatt data center cooling units"
+     },
+     "source": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-13T07:01+08:00"
+}
