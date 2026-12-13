@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-14",
+ "type": "weekly",
+ "weekly": {
+  "zh": "本週 AI 領域迎來技術自主性與安全攻防的關鍵轉折。三大主要趨勢浮現：首先，AI Agent 的能力與威脅同步升級，從利用 Agent 暴力分析韌體破解 HDCP 2.x，到野外出現首個鎖定 Agent 感染的 AI Hulud 惡意活動，對抗已進入自主實體層面；其次，開源社群加速建構抗審查基礎設施，自 OpenFace 存檔庫到 BitTorrent 確定性 Infohash 規範，全面防堵模型抹除與管制；第三，多模態端側化與專業推理持續突破，原生影音理解與瀏覽器端語音推論日趨成熟。本週最關鍵三件事：OpenAI 推出原生影音旗艦 GPT-6.3 Astra 並釋出夏努爾猜想形式化證明；AI 代理攻防戰白熱化，針對 Agent 的安全攻擊與利用正式落地；美國參眾兩院針對 AI 問責與開源權重發布祭出更嚴格的立法審查草案。",
+  "en": "This week marked a critical inflection point in AI autonomy and adversarial security. Three key trends emerged: First, AI agent capabilities and attack surfaces expanded dramatically, ranging from firmware-cracking HDCP extraction to the wild outbreak of the 'AI Hulud' agent-targeting malware. Second, the open-source community accelerated anti-censorship infrastructure, deploying deterministic BitTorrent packaging and permanent model archives against model deletion risks. Third, multimodal efficiency leaped forward with desktop-grade 3D reasoning and zero-dependency local audio inference. The top three milestones: OpenAI unveiled GPT-6.3 Astra alongside a formal proof preprint for Schanuel's conjecture; weaponized AI agent attacks and countermeasures reached production scale; and US lawmakers escalated legislative scrutiny targeting open-weight releases and developer liabilities."
+ },
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "AI Agent 成功攻破 HDMI HDCP 2.x 加密：自動化分析 303 款顯示器韌體提取私鑰",
+      "en": "AI Agent Cracks HDMI HDCP 2.x Encryption Using Private Keys Extracted from 303 Monitor Models"
+     },
+     "detail": {
+      "zh": "資安研究人員部署自主 AI Agent，透過逆向分析 303 款主流顯示器之韌體鏡像，成功自動定位並萃取出未受妥善保護的 HDCP 2.x 根私鑰。這意味著長年保護數位視訊傳輸的加密標準遭到系統性瓦解，且證明了具備反組譯能力的 AI 代理能以近乎零邊際成本完成複雜的軟硬體密碼學逆向攻防。",
+      "en": "Security researchers deployed an autonomous AI agent that reverse-engineered firmware images across 303 consumer monitor models, systematically extracting compromised HDCP 2.x root private keys. This breakthrough effectively subverts the standard protecting digital video streams, demonstrating that autonomous code-analysis agents can execute complex hardware-cryptography extraction at virtually zero marginal cost."
+     },
+     "source": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "tags": [
+      "Security",
+      "AI Agent",
+      "Cryptography",
+      "Reverse Engineering"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "首起針對 AI Agent 的惡意擴散攻擊「AI Hulud」爆發，藉由工具鏈引導自動感染",
+      "en": "Live Malicious Campaign 'AI Hulud' Surfaces, Actively Targeting and Propagating Across AI Agents"
+     },
+     "detail": {
+      "zh": "資安機構揭露名為 AI Hulud 的新型在線惡意活動，該攻擊專門鎖定具備自主執行權限的 Coding 與自動化代理人，透過惡意提示詞注入與毒化套件依賴實施橫向移動。一旦代理人解析受感染專案，便會被誘導執行特定代碼並進一步污染內部工作流程，標誌著自主軟體生態系迎來首波原生蠕蟲級威脅。",
+      "en": "Cybersecurity researchers uncovered 'AI Hulud,' an active wild campaign engineered specifically to infect autonomous coding and workflow agents via prompt injection and poisoned package dependencies. When an agent analyzes an infected workspace, it gets tricked into executing payload instructions and propagating downstream, marking the arrival of the first generation of native worms targeting agentic ecosystems."
+     },
+     "source": "https://www.air.security/blog-posts/ai-hulud",
+     "tags": [
+      "Cybersecurity",
+      "Prompt Injection",
+      "Autonomous Agents",
+      "Malware"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "SID 研究揭露：全球 LLM 每 15 天生成的文字量已相當於整個公開網際網路總和",
+      "en": "SID Research Finds LLMs Generate the Equivalent of the Public Internet Every 15 Days"
+     },
+     "detail": {
+      "zh": "一項針對全球大模型推論吞吐量的計量研究顯示，當前所有商業 API 與開源模型的每日文字輸出量已超過數十兆 Token，僅需兩週即可產出等同於人類過去三十年累積的公開網頁文字規模。這凸顯了合成數據（Synthetic Data）對未來模型訓練集的壓倒性覆蓋，以及網頁抓取（Scraping）防毒化架構的急迫性。",
+      "en": "A quantitative study on global LLM inference throughput reveals that daily text generation across commercial APIs and open weights exceeds tens of trillions of tokens, reproducing the textual volume of the entire public web every two weeks. The findings highlight the existential saturation of synthetic data across the open web and the immediate need for robust data-provenance and anti-poisoning pipelines."
+     },
+     "source": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "tags": [
+      "LLM",
+      "Data Drift",
+      "Synthetic Data",
+      "Internet Scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "PirateFace 提出開源模型確定性 BitTorrent Infohash 打包規範，確保分散式散佈一致性",
+      "en": "PirateFace Publishes Packing Specification for Deterministic BitTorrent Infohashes in Open Weights"
+     },
+     "detail": {
+      "zh": "面對中心化託管平台隨時可能進行模型下架或審查，PirateFace 推出標準化模型封裝規範 PACKING_SPEC。透過固定的目錄排序、檔案邊界填充與雜湊策略，確保任何人從 Hugging Face 或原始權重產生的 .torrent 檔案都能產生完全相同的 infohash，實現真正免去中心化伺服器的確定性 P2P 模型散佈與校驗。",
+      "en": "To safeguard open-weights against centralized takedowns and platform censorship, PirateFace introduced PACKING_SPEC, a deterministic packaging standard for model weights. By enforcing strict file ordering, chunk padding, and metadata hashing, it ensures identical BitTorrent infohashes across disparate packagers, paving the way for truly decentralized, content-addressed P2P model distribution."
+     },
+     "source": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "tags": [
+      "BitTorrent",
+      "Decentralized AI",
+      "Open Weights",
+      "Reproducibility"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "datasette-auth-atproto 0.1 發布：免配置 OAuth，直接以 Bluesky 與 AT 協定身分登入 Datasette",
+      "en": "datasette-auth-atproto 0.1 Released: Native 'Sign In with Bluesky' for Datasette Without OAuth Boilerplate"
+     },
+     "detail": {
+      "zh": "Simon Willison 釋出全新外掛 datasette-auth-atproto，讓任何 Datasette 資料實例能直接使用 Bluesky 帳號或 AT Protocol 標識進行驗證。開發者無需在第三方後台預先註冊 OAuth App 或管理密鑰，安裝外掛即可利用分散式 DID 體系完成零摩擦的身分鑑別與權限控管。",
+      "en": "Simon Willison rolled out datasette-auth-atproto 0.1, enabling Datasette instances to authenticate users directly via Bluesky handles or any AT Protocol identifier. Unlike traditional OAuth setups, it requires zero developer dashboard configuration or client secret management, tapping directly into decentralized DID architecture for instant auth."
+     },
+     "source": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "tags": [
+      "Datasette",
+      "Bluesky",
+      "ATProto",
+      "Authentication",
+      "Open Source"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Simon Willison 深度實測 GPT-6.3 Astra：在 2D/3D 動畫與空間建模展現突變式實力",
+      "en": "Simon Willison Tests GPT-6.3 Astra: Remarkable Breakthroughs in 2D Animation and 3D Modeling"
+     },
+     "detail": {
+      "zh": "實測指出 OpenAI 新發布的 GPT-6.3 Astra 不僅能理解影音輸入，在根據自然語言指令即時生成結構化 3D 資產、向量動畫與連貫動態場景方面表現驚人。這證明原生多模態融合架構已跨越單純幀生成，具備幾何感知與空間編程能力，對獨立遊戲與數位內容工作流帶來巨大衝擊。",
+      "en": "Hands-on benchmarks by Simon Willison demonstrate that OpenAI's GPT-6.3 Astra excels far beyond raw video synthesis, demonstrating profound capabilities in structured 3D modeling and declarative 2D animations from prompt cues. Its native multimodal reasoning marks a transition from pixel hallucinations to true geometric and spatial awareness for visual developer workflows."
+     },
+     "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "tags": [
+      "GPT-6.3",
+      "OpenAI",
+      "3D Modeling",
+      "Multimodal"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Datasette 詳解 AT 協定與細粒度權限整合：將資料探索工具化為去中心化協同平台",
+      "en": "Datasette Demonstrates AT Protocol Integration Alongside Fine-Grained Access Control"
+     },
+     "detail": {
+      "zh": "結合最新釋出的 AT 協定外掛，Datasette 團隊進一步展示了如何利用分散式身分綁定資料庫級別的權限策略。開發者可依據使用者的去中心化身分（DID）動態授予 SQL 查詢、表單寫入或中繼資料修改權限，為自託管數據工具提供了極佳的無伺服器身分架構示範。",
+      "en": "Expanding on its latest AT Protocol plugin, Datasette detailed a reference architecture tying decentralized identities to granular database permission rules. Developers can map decentralized identifiers (DIDs) directly to table-level read/write rules and execution policies, showcasing an elegant serverless identity model for self-hosted data tools."
+     },
+     "source": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "tags": [
+      "Datasette",
+      "Permissions",
+      "Identity",
+      "Database"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 釋出夏努爾猜想（Schanuel's conjecture）形式化證明論文預印本",
+      "en": "OpenAI Publishes Formal Verification Preprint Claiming Proof of Schanuel's Conjecture"
+     },
+     "detail": {
+      "zh": "OpenAI 於 GitHub 數學專案庫正式釋出論文預印本，宣稱運用自動推理結合神經引導的形式化驗證系統，完成了長年未決的超越數論難題夏努爾猜想之證明。若後續經數學社群審查通過，將是高階神經推理架構在純粹數學領域取得的最顯著突破之一。",
+      "en": "OpenAI uploaded a preprint to its GitHub mathematics repository claiming a formal proof of Schanuel's conjecture, a longstanding open problem in transcendental number theory, solved via neural-guided automated theorem proving. If verified by peer review, it represents one of the most substantial milestones of formal reasoning models in pure mathematics."
+     },
+     "source": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "tags": [
+      "Formal Verification",
+      "Mathematics",
+      "OpenAI",
+      "Deep Reasoning"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "資安研究發現：經典電玩《俄羅斯方塊》可作為阻斷惡意 AI 滲透的「蜜罐誘餌」",
+      "en": "Researchers Discover Video Games Like Tetris Act as Effective Decoys to Derail AI Cyberattacks"
+     },
+     "detail": {
+      "zh": "最新網路安全研究顯示，當自主入侵型 AI Agent 遭遇伺服器端佈署的文字/終端版《俄羅斯方塊》等交互式遊戲環境時，其任務規劃模組會被環境狀態反饋強烈吸引，陷入遊戲目標解題循環而放棄原定滲透目標。這種認知側向干擾為反 Agent 防禦工事提供了新穎的低成本防護思路。",
+      "en": "New defensive security research reveals that autonomous offensive AI agents can be completely derailed by terminal-based game honeypots such as Tetris. When exposed to real-time interactive game loops, the agent's planning framework prioritizes state-optimization over original exploitation targets, opening up novel cognitive-diversion techniques for active defense."
+     },
+     "source": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "tags": [
+      "AI Security",
+      "Honeypot",
+      "Agent Alignment",
+      "Cognitive Decoy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Anthropic 大規模調查近 50 萬名用戶：開發者對 Claude 最大的訴求是「AI 安全」",
+      "en": "Anthropic Survey of Nearly 500,000 Users Finds 'AI Safety' Top Priority for Claude Developers"
+     },
+     "detail": {
+      "zh": "Anthropic 針對 490,074 名 Claude 及 Claude Code 開發者進行了深入回饋調查，結果顯示相較於盲目追求推論速度或降價，社群首要期待是更嚴格的輸出可信度、防越獄機制與穩定的程式碼安全性。這顯示工程用戶在生產端部署 Agent 時，可控性與護欄已取代單純參數量成為核心競爭壁壘。",
+      "en": "Anthropic surveyed 490,074 active Claude and Claude Code users, discovering that developers prioritize AI safety, guardrail reliability, and deterministic code security well above raw inference speed or marginal price cuts. The data underscores that enterprise teams moving agents into production now value alignment and predictability over speculative benchmark gains."
+     },
+     "source": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "AI Safety",
+      "Developer Survey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "供應鏈消息稱 Apple 擬於 2027 年 iPhone 二十週年之際密集發表智慧眼鏡與多款 AI 終端硬體。",
+      "en": "Supply chain reports suggest Apple is preparing an onslaught of AI hardware, including smart glasses, for the 2027 iPhone 20th anniversary."
+     },
+     "source": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+     "headline": {
+      "zh": "歐美社群平台湧現大量 AI 生成維京歷史迷因影片，因暗藏特定政治宣傳符號引發社群平台審查爭議。",
+      "en": "Viral AI-generated Viking memes flood social platforms, sparking moderation controversies over embedded political dog-whistles."
+     },
+     "source": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-14T07:01+08:00"
+}

@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "reports": [
+  {
+   "date": "2026-12-14",
+   "type": "weekly",
+   "summary": {
+    "zh": "AI攻防實體化：Agent破HDCP、感染鏈蔓延",
+    "en": "AI Agent security escalates as HDCP falls and malware spreads"
+   }
+  },
   {
    "date": "2026-12-13",
    "type": "daily",
