@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-14",
+ "latest": "2026-12-16",
  "reports": [
+  {
+   "date": "2026-12-16",
+   "type": "daily",
+   "summary": {
+    "zh": "桌面 Agent 熱戰開打，邊緣生成迎突破。",
+    "en": "Desktop agents heat up while on-device generation makes major strides."
+   }
+  },
   {
    "date": "2026-12-14",
    "type": "weekly",
