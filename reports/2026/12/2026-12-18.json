@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-18",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Mistral 發布 Mistral 5 Nano 與 Flash：具備 1M 上下文的開源端點與高吞吐模型",
+      "en": "Mistral Unveils Mistral 5 Nano and Flash with 1M Context Window"
+     },
+     "detail": {
+      "zh": "Mistral 推出最新世代開源權重模型 Mistral 5 Nano 與 Flash，主打百萬 Token 長上下文並正面對標中系開源架構。兩款模型分別針對端點部署與高吞吐 API 推論進行極致優化，直接降低開發者在長文檔分析與本地 Agent 應用的硬體門檻。",
+      "en": "Mistral AI has released open-weight Mistral 5 Nano and Flash models featuring a 1M token context window. Designed for on-device deployment and cost-efficient cloud throughput respectively, they directly challenge recent open-weight alternatives."
+     },
+     "source": "https://mistral.ai/news/mistral-5/",
+     "tags": [
+      "LLM",
+      "Open Source",
+      "Mistral",
+      "Edge AI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google DeepMind 發表專用資安防禦前沿模型 Gemini Titanium",
+      "en": "Google DeepMind Launches Gemini Titanium for Frontier Cyber Defense"
+     },
+     "detail": {
+      "zh": "DeepMind 發布首款專注於前沿網路防禦的專用大模型 Gemini Titanium，具備自動化挖掘重大關鍵設施零日漏洞（Zero-Day）與即時補丁驗證能力。這標誌著防禦導向的專用 AI 正式進入企業級與基礎架構防護流程。",
+      "en": "Google DeepMind introduced Gemini Titanium, its first dedicated frontier model engineered for cybersecurity. Designed to discover zero-day vulnerabilities and assist defenders in critical infrastructure, it signals a shift toward specialized frontier defense agents."
+     },
+     "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "tags": [
+      "Cybersecurity",
+      "Google DeepMind",
+      "Gemini",
+      "AI Safety"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "新版 DeepSeek Flash 在編程評測中超越 Sonnet 5.5 與 GPT-6 Astra",
+      "en": "New DeepSeek Flash Outperforms Sonnet 5.5 and GPT-6 Astra on Coding Benchmark"
+     },
+     "detail": {
+      "zh": "第三方基準測試顯示，DeepSeek 新推的 V4.1 Flash 版本在編程 Agent 評測上取得顯著突破，在 Artificial Analysis 指標上大幅躍升。這顯示輕量化推理模型的代碼生成能力已逼近甚至超越一線閉源旗艦。",
+      "en": "Benchmark runs reveal the updated DeepSeek V4.1 Flash has surpassed leading proprietary models like Claude Sonnet 5.5 in agentic code generation. The update gained 12 points on the Artificial Analysis Coding Agent Index, setting a new bar for price-to-performance."
+     },
+     "source": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "tags": [
+      "DeepSeek",
+      "Coding",
+      "Benchmark",
+      "LLM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Hugging Face 正式釋出 tokenizers v1.0.0 正式版",
+      "en": "Hugging Face Releases tokenizers v1.0.0"
+     },
+     "detail": {
+      "zh": "作為現代 LLM 基礎設施的核心庫，tokenizers 迎來 1.0.0 里程碑，在跨平台編譯、記憶體安全與邊界分詞正確性上進行全面重構。開發者在建構高併發推論流水線與跨語言部署時將獲得顯著的效能與穩定度提升。",
+      "en": "Hugging Face announced the v1.0.0 release of tokenizers, delivering major improvements in speed, edge-case tokenization accuracy, and cross-platform compatibility for production LLM pipelines."
+     },
+     "source": "https://huggingface.co/blog/tokenizers-v1-release",
+     "tags": [
+      "Hugging Face",
+      "Tokenizers",
+      "Infrastructure",
+      "Rust"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Opensky：OpenAI Skydive 桌面語音模式的開源替代方案",
+      "en": "Opensky: An Open-Source Alternative to OpenAI Skydive"
+     },
+     "detail": {
+      "zh": "社群開發者開源了 Opensky，旨在以本地端與開源模型架構重現 OpenAI 桌面無縫語音控制與系統互動功能。該專案降低了對閉源語音 API 的依賴，為 Linux 與本地優先開發者提供彈性整合方案。",
+      "en": "Opensky is an open-source project designed to replicate OpenAI's Skydive ambient voice-control capabilities on the desktop, giving developers an inspectable, local-friendly voice interaction stack."
+     },
+     "source": "https://github.com/saadkamal/opensky",
+     "tags": [
+      "Open Source",
+      "Voice AI",
+      "GitHub",
+      "Desktop Agent"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "vLLM 整合 Molmo 3 的語義分割與無文字座標點選功能",
+      "en": "vLLM Adds Segmentation and Text-Free Pointing for Molmo 3"
+     },
+     "detail": {
+      "zh": "AllenAI 與 vLLM 合作，在推論引擎中直接原生支援 Molmo 3 的指向定位與視覺分割。此舉讓視覺 Agent 不再需要昂貴的文字中介坐標轉換，顯著優化多模態推論吞吐量與延遲。",
+      "en": "vLLM has integrated native support for Molmo 3's segmentation and text-free pointing primitives. This optimization enables high-throughput visual agent execution without clumsy coordinate-to-text token conversions."
+     },
+     "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "tags": [
+      "vLLM",
+      "Multimodal",
+      "Vision Agent",
+      "Inference"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Google 將 Gemini 的 macOS 電腦控制功能（Computer Use）轉為免費開放",
+      "en": "Google Makes Gemini Computer Use Free on macOS"
+     },
+     "detail": {
+      "zh": "Google 在其 macOS 獨立應用程式中免費開放 Computer Use 功能，支援後台視窗自動處理表單填寫、PDF 規格擷取與跨應用資料搬移。相較於競爭對手的高價 API 計費，此舉大幅壓低了桌面 Agent 的日常使用門檻。",
+      "en": "Google has rolled out Computer Use for free in its macOS desktop app, allowing Gemini to automate repetitive tasks like pulling spec data from documents into web apps inside an isolated background window."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "tags": [
+      "Gemini",
+      "Computer Use",
+      "macOS",
+      "Desktop Agent"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 發表 Gemini Live 1 與支援全雙工對話的 Live Duplex 1",
+      "en": "Google Introduces Gemini Live 1 and Gemini Live Duplex 1"
+     },
+     "detail": {
+      "zh": "DeepMind 揭露新一代語音模型 Gemini Live 1 及 Duplex 變體，具備真實全雙工（Full-Duplex）架構與超低延遲中斷處理能力。系統能在用戶即時插話時維持對話上下文流暢性，適合構建下一代語音客服與即時通話輔助。",
+      "en": "Google DeepMind detailed Gemini Live 1 and Gemini Live Duplex 1, introducing native full-duplex conversational audio models with instant interruption handling and low turn-taking latency."
+     },
+     "source": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "tags": [
+      "Audio AI",
+      "Gemini",
+      "Speech",
+      "Full Duplex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "MolmoWeb2：完全開源的強化學習視覺瀏覽器操作 Agent",
+      "en": "MolmoWeb2: Advancing Open Visual Web Agents via Reinforcement Learning"
+     },
+     "detail": {
+      "zh": "研究團隊推出 MolmoWeb2 家族（涵蓋 2B 至 27B 規模），公布完整的強化學習訓練配方與資料集。該模型在直接操作瀏覽器與複雜 Web 工作流上達到了能與頂級閉源 API 競爭的效能曲線，打破目前 Web Agent 訓練細節不透明的現狀。",
+      "en": "A new paper introduces MolmoWeb2, an open-weight visual web agent family (2B to 27B) trained via RL for autonomous browser manipulation, offering fully documented recipes and Pareto-frontier efficiency against proprietary APIs."
+     },
+     "source": "https://arxiv.org/abs/2612.27067v1",
+     "tags": [
+      "Research",
+      "Web Agent",
+      "Reinforcement Learning",
+      "Multimodal"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "研究提出權重空間採樣（Weight-Space Sampling）：翻轉傳統 Token 採樣策略",
+      "en": "Weight-Space Sampling: Sampling Language Models by Perturbing Parameters"
+     },
+     "detail": {
+      "zh": "論文顛覆傳統固定權重、在輸出 Token 機率分佈中取樣的做法，改為在權重空間加入擾動並始終取 Argmax。實驗顯示此法能產生更具全局語義多樣性且結構穩定的生成文本，為探索模型表徵分佈開闢新路徑。",
+      "en": "Researchers propose weight-space sampling, perturbing model weights around the trained checkpoint and taking top-1 token predictions instead of sampling over output logits, yielding novel generation diversity dynamics."
+     },
+     "source": "https://arxiv.org/abs/2612.27227v1",
+     "tags": [
+      "Research",
+      "Sampling",
+      "LLM",
+      "Model Architecture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenIntelligence 基金會發起聯署，呼籲美國國會保護開源與開放權重 AI",
+      "en": "OpenIntelligence Foundation Calls on Congress to Protect Open-Source and Open-Weight AI"
+     },
+     "detail": {
+      "zh": "開源社群與學術界發起重量級請願，敦促立法機構在規範前沿 AI 風險時，嚴格區分閉源超大型服務與可審查的開源權重。此倡議旨在避免合規門檻意外扼殺中小型開發者、獨立研究者及本地自主研發能力。",
+      "en": "The OpenIntelligence Foundation has submitted an open appeal to US Congress, cautioning against broad frontier AI regulations that could inadvertently outlaw open weights and hinder independent research."
+     },
+     "source": "https://openintelligence.foundation/protect-open-models/",
+     "tags": [
+      "Open Source",
+      "Policy",
+      "Regulation",
+      "AI Governance"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 與 FTC 達成 10 億美元和解，承諾允許校園停用搜尋 AI 摘要",
+      "en": "Google Pays $1B in FTC Settlement, Allows Schools to Disable AI Search Features"
+     },
+     "detail": {
+      "zh": "因強制在校園教育版產品中推廣 AI Overviews 涉及隱私與青少年資訊爭議，Google 支付 10 億美元和解金，並為學校管理員提供明確的「完全關閉 AI 模式」開關。這為企業與機構級採購樹立了更具強制性的資料控制先例。",
+      "en": "Google has settled with the US FTC for $1 billion over mandatory AI overviews in educational environments. As part of the terms, Google is forced to give school administrators an opt-out toggle from AI search modes."
+     },
+     "source": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+     "tags": [
+      "Google",
+      "FTC",
+      "Compliance",
+      "Search"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "Adobe Photoshop 與 Lightroom 新增全域開關，允許創作者完全關閉所有生成式 AI 功能。",
+      "en": "Adobe introduces a new setting in Photoshop and Lightroom to completely turn off all generative AI tools."
+     },
+     "source": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    },
+    {
+     "headline": {
+      "zh": "新創公司因疑似觸犯 Gemini 使用條款，整組 GCP 專案遭 Google 無預警直接停權。",
+      "en": "Canarics reports Google suspended their entire GCP cloud project over an alleged Gemini terms-of-service violation."
+     },
+     "source": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    },
+    {
+     "headline": {
+      "zh": "AI 應用建構工具 Lovable 拓展至原生行動端，支援自然語言直接產生並測試 iOS/Android App。",
+      "en": "Lovable expands beyond web, allowing developers to vibe-code and test native iOS and Android mobile apps."
+     },
+     "source": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    },
+    {
+     "headline": {
+      "zh": "美國商務部研議推動晶片強制內建軟體「自毀鎖」，凡走私至禁運區之 GPU 將被遠端變磚。",
+      "en": "US Commerce Secretary proposes requiring chipmakers to implement software capable of bricking export-controlled GPUs if smuggled."
+     },
+     "source": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-18T07:01+08:00"
+}

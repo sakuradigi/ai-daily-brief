@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-16",
+ "latest": "2026-12-18",
  "reports": [
+  {
+   "date": "2026-12-18",
+   "type": "daily",
+   "summary": {
+    "zh": "Mistral 5 開源釋出，資安與端點模型成焦點。",
+    "en": "Mistral releases v5 open weights; cyber AI and edge models take center stage."
+   }
+  },
   {
    "date": "2026-12-16",
    "type": "daily",
