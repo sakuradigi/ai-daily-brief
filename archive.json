@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-18",
+ "latest": "2026-12-20",
  "reports": [
+  {
+   "date": "2026-12-20",
+   "type": "daily",
+   "summary": {
+    "zh": "Anthropic緊縮研究引反彈，雙工即時模型與推論加速競賽白熱化",
+    "en": "Anthropic faces backlash over research curbs; live multimodal and inference speedups advance"
+   }
+  },
   {
    "date": "2026-12-18",
    "type": "daily",

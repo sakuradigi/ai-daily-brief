@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-20",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Anthropic 擴大研究防護限制引發開源社群強烈反彈",
+      "en": "Anthropic's Expanded Research Safeguards Trigger Fierce Developer Backlash"
+     },
+     "detail": {
+      "zh": "Anthropic 宣布擴大 AI 研究安全防護政策限制部分前沿研究，社群批評其假安全之名行護城河之實，甚至催生出「MIT + NO CLAUDE」開源授權與抵制運動。這項政策引發開發者對前沿研究走向閉門封閉的深層擔憂。",
+      "en": "Anthropic announced expanded research safeguards restricting certain frontier work, triggering intense backlash over whether safety is being weaponized to curb competition. The friction spurred the 'MIT + NO CLAUDE' license and boycott campaigns, heightening developer concerns over closed research ecosystems."
+     },
+     "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "tags": [
+      "Anthropic",
+      "AI Safety",
+      "Open Source",
+      "Policy"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 推出 GPT-Live-1.2：支援 API 與全雙工即時視訊互動",
+      "en": "OpenAI Launches GPT-Live-1.2 Featuring Full-Duplex Video and Audio"
+     },
+     "detail": {
+      "zh": "OpenAI 於 ChatGPT 與 API 同步釋出 GPT-Live-1.2，具備原生全雙工視訊能力，能邊看即時鏡頭串流邊聆聽並打斷回應。這大幅降低建構多模態即時 Agent 與視訊互動應用的延遲與架構複雜度。",
+      "en": "OpenAI rolled out GPT-Live-1.2 across ChatGPT and its API, enabling real-time full-duplex video where the model simultaneously watches a visual feed and converses with interruption support. This drastically reduces architecture complexity and latency for real-time multimodal agents."
+     },
+     "source": "https://openai.com/index/introducing-gpt-live-1-2",
+     "tags": [
+      "OpenAI",
+      "Multimodal",
+      "API",
+      "Real-Time"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 突襲發布 Gemini Helium：取代 Hydrogen 的輕量高效模型",
+      "en": "Google Drops Gemini Helium: New Lightweight Efficiency Model Replacing Hydrogen"
+     },
+     "detail": {
+      "zh": "Google 捨棄既有數字命名體系，正式發表 Gemini Helium 並即刻上線 Google Cloud API。該模型在維持高品質輸出的同時顯著降低 Token 消耗與延遲，直接取代僅推出一個月的 Hydrogen，成為輕量級部署的首選。",
+      "en": "Google introduced Gemini Helium on Google Cloud, shedding traditional version numbers to instantly replace the month-old Gemini 4 Hydrogen. Helium delivers stronger performance with lower token consumption and reduced latency for resource-sensitive production workloads."
+     },
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "tags": [
+      "Google",
+      "Gemini",
+      "LLM",
+      "Cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "chonk.cpp 實現單張 RTX 3090 跑 95B 模型達 107.9 tok/s",
+      "en": "chonk.cpp Runs 95B Model at 107.9 tok/s on a Single RTX 3090"
+     },
+     "detail": {
+      "zh": "開發者開源 chonk.cpp 推論核心，在單張消費級 RTX 3090（24GB VRAM）上將 Mistral 5 Nano (95B) 推論速度推至 107.9 tok/s。極致的量化與記憶體管線排程為邊緣與自建推論服務帶來極高性價比。",
+      "en": "The open-source chonk.cpp inference engine achieves 107.9 tok/s running Mistral 5 Nano (95B) on a single 24GB RTX 3090. Aggressive quantization and memory pipeline optimizations make large-scale local inference practical on consumer hardware."
+     },
+     "source": "https://github.com/V3sr/chonk.cpp",
+     "tags": [
+      "Open Source",
+      "Inference",
+      "Local LLM",
+      "C++"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Google 開源代碼圖譜工具，大幅壓低 Coding Agent Token 成本",
+      "en": "Google Open-Sources Code Graph Tool to Slashing Coding Agent Token Usage"
+     },
+     "detail": {
+      "zh": "Google 釋出基於 Spanner 的代碼圖譜開源工具，將代碼庫結構預先索引為關聯圖譜。讓 Coding Agent 只載入相關依賴節點而非灌入整份專案上下文，實測顯著砍低 Context Token 開銷並提升修復精準度。",
+      "en": "Google open-sourced a Spanner-based code graph system that indexes repositories into relational graphs. Coding agents retrieve precise dependency nodes instead of ingesting bulk context, significantly cutting token expenses while improving patch accuracy."
+     },
+     "source": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+     "tags": [
+      "Google",
+      "Coding Agents",
+      "Cost Optimization",
+      "Developer Tools"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Divemakeup：30MB Go 語言打造的 OpenAI Skydive 開源替代方案",
+      "en": "Divemakeup: Lightweight 30MB Go Alternative to OpenAI Skydive"
+     },
+     "detail": {
+      "zh": "針對 OpenAI 剛發布的桌面電腦控制功能，社群以 Go 語言快速實作出單一二進位（約 30MB）的開源方案 Divemakeup。開發者無需依賴官方私有運行環境即可自行串接自訂模型進行桌面自動化操控。",
+      "en": "In response to OpenAI's desktop control software, developers released Divemakeup, a ~30MB standalone Go binary replicating computer-use agent capabilities without tying developers to proprietary runtimes."
+     },
+     "source": "https://github.com/web-casa/divemakeup",
+     "tags": [
+      "Go",
+      "Agents",
+      "Open Source",
+      "Automation"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Anthropic 推出 Rattle 語言，隨即遭社群抓出驗證解析器漏洞",
+      "en": "Anthropic Unveils Rattle Language, Parsers Rapidly Audited with Bugs Found"
+     },
+     "detail": {
+      "zh": "Anthropic 開源新程式語言 Rattle，主打形式驗證與安全架構；然而獨立工程師迅速在其號稱經形式驗證的解析器中捕獲 3 個漏洞。這突顯即使在編譯器層級引入形式驗證，仍須經受實務邊界條件的檢驗。",
+      "en": "Anthropic open-sourced Rattle, a new programming language designed for formal verification and safety. Community developers quickly uncovered three bugs in its supposedly verified parser, highlighting edge-case challenges even in verified compiler designs."
+     },
+     "source": "https://github.com/anthropics/rattle",
+     "tags": [
+      "Anthropic",
+      "Compilers",
+      "Formal Verification",
+      "Programming Languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 揭露 Intelligent UI 技術架構：以編譯器驅動客戶端原生渲染",
+      "en": "OpenAI Details Intelligent UI Architecture: Server Compiler to Native Runtimes"
+     },
+     "detail": {
+      "zh": "OpenAI 技術解密 ChatGPT Intelligent UI 實作，採用全新回應協定、伺服器端編譯器與客戶端輕量運行環境，將模型輸出的結構即時編譯為原生元件。這為 Web 與 App 開發者提供動態生成生成式 UI 的標準化參考模式。",
+      "en": "OpenAI detailed the technical architecture behind ChatGPT's Intelligent UI, featuring a custom response format, server-side compiler, and native client runtimes. The blueprint offers developers a concrete pattern for dynamically rendering model outputs into native UI components."
+     },
+     "source": "https://openai.com/index/how-we-built-intelligent-ui",
+     "tags": [
+      "OpenAI",
+      "Frontend",
+      "UI/UX",
+      "Architecture"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "ChatGPT Skydive 語音電腦控制登陸 Windows 並擴大方案層級",
+      "en": "ChatGPT Skydive Voice Control Launches on Windows with Expanded Tiers"
+     },
+     "detail": {
+      "zh": "繼 macOS 版後，OpenAI 將 Skydive 語音桌面控制功能推向 Windows 桌面客戶端，並短暫下放給平價訂閱方案體驗。該工具整合即時語音、螢幕感知與系統調度，推動端點 AI 代理從瀏覽器走向本機作業系統操作。",
+      "en": "Following macOS, OpenAI rolled out its Skydive computer-use voice control to Windows desktop users while expanding trial access to cheaper tiers. The release pushes interactive multimodal system agents directly into local OS desktop environments."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "tags": [
+      "OpenAI",
+      "Windows",
+      "Desktop Agents",
+      "Voice"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Thinking Machines 釋出即時互動模型早期預覽版",
+      "en": "Thinking Machines Releases Early Preview of Real-Time Interactive Model"
+     },
+     "detail": {
+      "zh": "由前 OpenAI 技術長 Mira Murati 創立的 Thinking Machines 正式釋出其首款即時互動 AI 模型的小規模預覽。該模型強調超低延遲音訊流與環境對話能力，直接正面對標各大巨頭的即時多模態 API。",
+      "en": "Mira Murati's startup, Thinking Machines, launched a limited developer preview of its real-time multimodal model. Built around low-latency streaming audio and environmental comprehension, it aims to challenge incumbent real-time voice and video APIs."
+     },
+     "source": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "tags": [
+      "Thinking Machines",
+      "Real-Time",
+      "Multimodal",
+      "Startups"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "OpenAI 攜手 Etched：28 小時內榨出 Kimi-K3 晶片極限推論效能",
+      "en": "OpenAI and Etched Optimize Kimi-K3 Kernel to 97% Performance Ceiling in 28h"
+     },
+     "detail": {
+      "zh": "OpenAI 展示其模型在專用 ASIC 晶片 Etched 上的移植成果，團隊僅花費 28 小時編寫並最佳化 Kimi-K3 核心，便達到理論硬體天花板的 97%。這驗證了專用硬體搭配特化核心能在推論延遲與能耗比上拉開與通用 GPU 的差距。",
+      "en": "OpenAI reported porting models to Etched ASICs, optimizing a Kimi-K3 kernel within 28 hours to hit 97% of theoretical hardware capacity. The milestone highlights how specialized silicon and custom kernels can significantly outpace general GPUs in inference efficiency."
+     },
+     "source": "https://openai.com/index/faster-inference-with-etched",
+     "tags": [
+      "Hardware",
+      "Inference",
+      "ASIC",
+      "OpenAI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Relic-Y2K 模型釋出：知識庫完全切齊 1999 年 12 月 31 日",
+      "en": "Relic-Y2K Released: A Base Model Frozen at December 31, 1999"
+     },
+     "detail": {
+      "zh": "研究團隊釋出以嚴格 1999 年以前網路資料訓練的語言模型 Relic-Y2K，完全排除千禧年後的世界記憶。該模型為評估現代知識污染、文化變遷研究以及復古程式語言（如舊版 C/Perl/COBOL）推理提供了罕見的無污染實驗基準。",
+      "en": "Researchers launched Relic-Y2K, an LLM trained exclusively on pre-2000 data with a strict cutoff of December 31, 1999. It provides an uncontaminated baseline for studying temporal data contamination, historical shifts, and legacy code reasoning."
+     },
+     "source": "https://www.gr.inc/releases/relic",
+     "tags": [
+      "LLM",
+      "Research",
+      "Datasets",
+      "Benchmarks"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Anthropic 提撥 1 億美元資助科學界驗證 Claude 提出的生物學假說",
+      "en": "Anthropic Pledges $100M for Scientists to Validate Claude's Biology Conjectures"
+     },
+     "detail": {
+      "zh": "Anthropic 聲稱其自主 Agent 產出了數萬條生物學新假說，並設立高達 1 億美元的資助計劃邀請實體實驗室進行濕實驗驗證。此舉展示了將前沿 LLM 作為高通量假說生成器的探索方向，但也考驗著乾濕實驗交接的真實轉換率。",
+      "en": "Anthropic announced a $100M grant pool to fund academic wet-lab experiments testing tens of thousands of biology conjectures generated by Claude agents, probing the efficacy of LLMs as automated scientific hypothesis engines."
+     },
+     "source": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "tags": [
+      "Anthropic",
+      "Biotech",
+      "Science",
+      "Grants"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "美 FTC 與 DOJ 宣告「反向人才併購」納入反壟斷審查範圍",
+      "en": "FTC and DOJ Target Tech 'Reverse Acquihires' Under Antitrust Review"
+     },
+     "detail": {
+      "zh": "美國聯邦貿易委員會與司法部發布新指導方針，將科技巨頭藉由吸收新創團隊與技術授權、刻意規避併購通報的「反向收購」列入審查重點。這項監管收緊將直接衝擊大型雲端業者收購 AI 模型新創的退場策略與交易架構。",
+      "en": "The US FTC and DOJ announced policy guidance subjecting 'reverse acquihires'—where giants absorb a startup's key talent and IP without formal mergers—to antitrust scrutiny. The move complicates acquisition strategies for well-funded AI foundation labs."
+     },
+     "source": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "tags": [
+      "Antitrust",
+      "Policy",
+      "FTC",
+      "M&A"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "離職員工揭露 OpenAI 與 Anthropic 內部將商業競爭置於安全之上",
+      "en": "Former Insiders Allege OpenAI and Anthropic Prioritized Speed Over Safety"
+     },
+     "detail": {
+      "zh": "多名前員工公開披露，兩大領頭羊在面對激烈的市場競賽與營收壓力下，內部審查機制常遭邊緣化以確保模型快速部署。這些指控加深了監管機構對 AI 實驗室自主承諾透明度的質疑。",
+      "en": "Former employees from OpenAI and Anthropic voiced concerns that competitive pressures routinely overrode safety review protocols to hit commercial ship dates, sparking renewed skepticism over voluntary industry safety pledges."
+     },
+     "source": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Safety",
+      "Governance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "開源社群推「MIT + NO CLAUDE (MITNC-1.0)」授權協議，明文禁止 Anthropic 及其模型抓取或訓練代碼",
+      "en": "Developers publish 'MIT + NO CLAUDE' license (MITNC-1.0) barring Anthropic systems from code usage."
+     },
+     "source": "https://github.com/the-shop/mitnc"
+    },
+    {
+     "headline": {
+      "zh": "Google AI 可解釋性（Interpretability）團隊負責人 Neel Nanda 宣布離職",
+      "en": "Neel Nanda, head of Google's AI interpretability research team, announces his resignation."
+     },
+     "source": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+    },
+    {
+     "headline": {
+      "zh": "EFF 推出開源瀏覽器套件，一鍵剔除 Google 與 Bing 搜尋頁面頂部強制插入的 AI 摘要",
+      "en": "The EFF releases a browser extension removing injected AI Overviews from Google and Bing search results."
+     },
+     "source": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+     "headline": {
+      "zh": "經銷商與消費者實測揭露安全隱患，美國零售巨頭緊急下架多款 AI 聊天玩具",
+      "en": "Major US retailers pull generative AI-powered toys after safety tests expose inappropriate outputs."
+     },
+     "source": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 評估企業商業應用場景，暫緩原訂年內推出的智慧硬體音箱",
+      "en": "OpenAI delays plans for its standalone smart speaker hardware to reevaluate enterprise utilities."
+     },
+     "source": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-20T07:01+08:00"
+}
