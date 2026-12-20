@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-20",
+ "latest": "2026-12-21",
  "reports": [
+  {
+   "date": "2026-12-21",
+   "type": "weekly",
+   "summary": {
+    "zh": "開源抵制 Anthropic 爬蟲、OpenAI 攻克千禧難題、美通過晶片新規",
+    "en": "Developer boycott of Claude, OpenAI solves BSD conjecture, US passes chip bill."
+   }
+  },
   {
    "date": "2026-12-20",
    "type": "daily",

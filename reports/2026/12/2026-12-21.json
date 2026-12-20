@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-21",
+ "type": "weekly",
+ "weekly": {
+  "zh": "回顧過去一週，AI 領域迎來三個關鍵趨勢：一是推論成本與在地部署極限持續被打破（如 chonk.cpp 單張 3090 榨出 107.9 tok/s、DeepSeek 推進低價高吞吐推論）；二是「桌面級即時多模態與電腦操作」全面白熱化，OpenAI Skydive、Google Gemini 陸續下放語音桌面控制，並引發開源替代潮（Opensky、Divemakeup）；三是 AI 安全與社群反彈白熱化，Anthropic 祭出嚴苛防護後引發社群「MITNC-1.0」排他授權與抵制潮。本週最重要的 3 件事：OpenAI 宣稱接連突破千禧年數學難題並推進全雙工視訊互動；Google 與 Anthropic 雙雙遭遇資安漏洞與社群信任危機；美歐監管與晶片管制法律進一步收緊，實體硬體與人才併購全面納管。",
+  "en": "Looking back over the past week, three major macro trends have emerged: extreme cost-efficiency in local and cloud inference (chonk.cpp pushing 107.9 tok/s on an RTX 3090, DeepSeek accelerating cheap high-throughput serving); an all-out race in real-time computer-use and voice agents (OpenAI Skydive, Gemini Computer Use, and open-source counterparts like Divemakeup); and escalating tensions around corporate safety policies, marked by developer backlash and boycott licenses against Anthropic. The top three critical events this week: OpenAI claiming back-to-back mathematical breakthroughs on Millennium Prize conjectures alongside full-duplex video APIs; Google and Anthropic facing severe security disclosures and developer pushback; and tightening US export controls and antitrust crackdowns spanning both hardware and reverse-acquihire deals."
+ },
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "開源社群發起「Robotic」專案：全網全面阻擋 Anthropic 爬蟲與流量",
+      "en": "Open Source Community Launches 'Robotic' Project to Block Anthropic Traffic Globally"
+     },
+     "detail": {
+      "zh": "繼 MITNC-1.0 授權爭議後，GitHub 出現破千星專案「robotic」與「Dump Claude」倡議，提供防護規則與腳本封鎖 Anthropic 爬蟲抓取網站資料。社群反對其將研究防護轉為閉門鎖國，呼籲站長與開發者以具體阻擋行動反對商業掠奪與不透明安全政策。",
+      "en": "Following license disputes over Anthropic's research guardrails, the community rolled out 'robotic' and 'dumpclaude.com' to actively block Anthropic's scrapers and IP ranges. Developers are mobilizing against proprietary model scraping while demanding research openness and equitable data rights."
+     },
+     "source": "https://github.com/LEXUGE/robotic",
+     "tags": [
+      "Community",
+      "Anthropic",
+      "Web Scraping",
+      "Open Source"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "OpenAI 宣稱以形式化證明解決千禧年數學難題 BSD 猜想有理數橢圓曲線階數問題",
+      "en": "OpenAI Publishes Preprint Claiming Proof of the BSD Rank Conjecture for Elliptic Curves over ℚ"
+     },
+     "detail": {
+      "zh": "OpenAI 於 GitHub 突發釋出形式化數學論文預印本，宣稱證明了千禧年大獎難題之一「貝赫和斯維訥通-戴爾猜想（BSD Conjecture）」在有理數橢圓曲線上的階數問題。繼日前夏努爾猜想後，AI 於純數論核心領域的連續突破再次撼動全球數學界驗證機制。",
+      "en": "OpenAI released a preprint in its math repository claiming a formal proof of the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ, one of the Millennium Prize Problems. This adds another massive milestone to AI-driven formal mathematics that has left theorists racing to peer-review the machine-generated proofs."
+     },
+     "source": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+     "tags": [
+      "OpenAI",
+      "Mathematics",
+      "Formal Verification",
+      "Research"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "資安研究員揭露 Gemini 權限漏洞：可攔截即時外洩之全球用戶對話標題串流",
+      "en": "Security Researcher Discloses Leak Exposing Live Stream of Global Gemini Chat Titles"
+     },
+     "detail": {
+      "zh": "資安研究員 Paul Koeck 發布漏洞報告，指出 Google Gemini 介面存在授權檢驗缺失，允許外部建立連線並接收全球用戶新建立對話的即時標題推播。該漏洞直接危及企業敏感專案名稱與使用者隱私，目前 Google 已緊急修補此端點。",
+      "en": "Security researcher Paul Koeck detailed an authentication flaw in Google Gemini that permitted an external listener to intercept a live websocket feed of newly generated chat titles from users worldwide. The exposure poses serious risks to enterprise confidentiality and user privacy, prompting an immediate patch from Google."
+     },
+     "source": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "tags": [
+      "Google",
+      "Gemini",
+      "Security",
+      "Privacy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Simon Willison 推出 <datasette-lite> 網頁組件：瀏覽器端純 WASM 資料庫直接嵌入",
+      "en": "Simon Willison Releases <datasette-lite> Web Component for In-Browser WASM SQLite Exploration"
+     },
+     "detail": {
+      "zh": "Datasette Lite 正式發布 npm 套件與標準 Web Component，利用 Pyodide 和 WebAssembly 將 Python 與 SQLite 完整運行於使用者瀏覽器。開發者只需一行客製 HTML 標籤或 CDN 引用，即可免後端伺服器在靜態網頁嵌入互動式資料探索介面。",
+      "en": "Datasette Lite is now packaged as a reusable npm package and standard Web Component, running SQLite and Datasette completely client-side via Pyodide and WebAssembly. Developers can now embed zero-backend, interactive data exploration interfaces onto any static page with a single HTML tag."
+     },
+     "source": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+     "tags": [
+      "Datasette",
+      "WASM",
+      "Web Component",
+      "Open Source"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "SSHush：支援政策感知與敏感上下文隔離的新一代 SSH Agent",
+      "en": "SSHush: A Policy-Aware SSH Agent Built for Granular Access Control and AI Environments"
+     },
+     "detail": {
+      "zh": "針對日益普及的自動化腳本與 AI Coding Agent 連線需求，開源工具 SSHush 帶來具備安全原則防護的 SSH Agent。它能依據來源程序、目標主機及特定時段施加細粒度簽署限制，有效防止本機自動化代理人在背後被提權盜用憑證。",
+      "en": "Addressing the rise of automated coding scripts and local agents, SSHush provides a policy-aware SSH agent featuring granular signing rules. It evaluates client processes, destination hosts, and operational contexts to prevent rogue or compromised AI tools from misusing local credentials."
+     },
+     "source": "https://sshu.sh/",
+     "tags": [
+      "Security",
+      "DevOps",
+      "Open Source",
+      "CLI"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Datasette 架構解密：以「Baked Data」靜態預編譯模式支撐高效能內容發布",
+      "en": "Datasette Architecture Deep-Dive: Leveraging the 'Baked Data' Pattern for Resilient Publishing"
+     },
+     "detail": {
+      "zh": "Simon Willison 分享 datasette.io 運作核心，詳解如何透過 MacWhisper 與 Claude Code 產出音訊逐字稿，並將資料集打包為唯讀 SQLite 資料庫直接部署。這種「烘焙資料（Baked Data）」架構徹底省去傳統 ORM 與快取複雜度，提供極致穩定的靜態推論與發布效能。",
+      "en": "Simon Willison detailed the architectural setup of datasette.io, illustrating how audio transcripts generated by Claude Code and MacWhisper are packaged directly into immutable SQLite files. This 'Baked Data' strategy eliminates complex ORM and caching layers, enabling high-performance, cost-effective static hosting."
+     },
+     "source": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "tags": [
+      "Architecture",
+      "Datasette",
+      "SQLite",
+      "Developer Experience"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "極限壓低推論成本：未過濾版 DeepSeek v4.1 Flash 跑出 812 tok/s 且價格僅官方零頭",
+      "en": "DeepSeek v4.1 1214 Flash Serving Reaches 812 tok/s at Ultra-Low Uncensored Pricing"
+     },
+     "detail": {
+      "zh": "第三方推論平台 compute.cheap 上線未過濾版 DeepSeek v4.1-Flash，實測推論速率達 812 token/s，大幅刷新商用 Flash 模型的性價比水準。此類高吞吐低延遲端點為高頻呼叫的 Agent 與即時語法分析工作流提供極低門檻的自託管替代選擇。",
+      "en": "Inference provider compute.cheap launched an uncensored deployment of DeepSeek v4.1-Flash hitting 812 tokens per second at disruptive price points. The ultra-high throughput caters directly to agent loops and code transformation pipelines seeking to evade proprietary rate caps and high API bills."
+     },
+     "source": "https://compute.cheap/models/deepseek-v4-1-flash",
+     "tags": [
+      "DeepSeek",
+      "Inference",
+      "API",
+      "Cost Optimization"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "開發者發布省錢指南：剖析規避 Claude 高昂 API 計費的架構重構策略",
+      "en": "Guide Highlights Architectural Patterns to Drastically Cut Claude API Expenditures"
+     },
+     "detail": {
+      "zh": "工程師 Lukas Schwab 撰文分析企業與獨立開發者面臨的 Claude API 帳單痛點，提出混合模型路由架構。文章詳解如何利用本地小模型或開源 Flash 模型過濾重複 prompt 與前置萃取，僅在最後推論環節呼叫 Claude，平均能降低超過 60% 的 API 開銷。",
+      "en": "Developer Lukas Schwab outlined practical routing patterns designed to slash Claude API costs without sacrificing quality. The approach offloads token-heavy preprocessing, parsing, and intent classification to cheaper local or flash models, reserving Claude strictly for synthesis to cut bills by over 60%."
+     },
+     "source": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "tags": [
+      "API",
+      "Claude",
+      "Optimization",
+      "Architecture"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "工程師惡搞推出「Claudnt」：諷刺安全對齊過度的「拒絕一切請求」聊天機器人",
+      "en": "Developer Launches 'Claudnt': A Satirical Chatbot That Completely Refuses Every Request"
+     },
+     "detail": {
+      "zh": "針對近期主流商用模型因過度防護而頻頻對無害 prompt 發動拒答的情況，開發者 Daniel Litt 上線展示專案「Claudnt」。無論使用者輸入任何程式問題或數學驗證，該模型皆以極度嚴肅的「對齊與安全疑慮」為由全數拒絕，在社群引發對 AI 矯枉過正的熱烈共鳴。",
+      "en": "Mocking recent over-alignment and refusal rates in proprietary models, Daniel Litt launched 'Claudnt', a research demo that sanctimoniously refuses every user prompt on safety grounds. The project went viral among developers frustrated by false-positive alignment filters in production LLMs."
+     },
+     "source": "https://www.daniellitt.com/research-preview/",
+     "tags": [
+      "Alignment",
+      "Humor",
+      "AI Safety",
+      "UX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "The Verge 專題：OpenAI 頻傳攻克千禧難題，對傳統純數研究帶來衝擊與挑戰",
+      "en": "OpenAI Claims Another Millennium Prize Breakthrough as Math Community Grapples with AI Proofs"
+     },
+     "detail": {
+      "zh": "隨著 OpenAI 先後釋出形式化證明預印本，The Verge 分析此波 AI 浪潮對學術界的衝擊。儘管機器自動定理證明具備可驗證性，但篇幅極巨、缺乏人類直覺洞察的符號推導鏈，正考驗當前全球頂尖數學家有限的同儕審查產能。",
+      "en": "Following OpenAI's preprint solving major aspects of the BSD conjecture, The Verge reports on the profound cultural and epistemic shock across academic mathematics. While formalized proofs guarantee computational correctness, their sheer complexity strains the traditional human peer-review infrastructure."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "tags": [
+      "OpenAI",
+      "Mathematics",
+      "AI Research",
+      "Formal Methods"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Maciej Cegłowski 論「寫程式 vs. 純文字」認知斷層：工具親身體驗決定 AI 變革看法",
+      "en": "Maciej Cegłowski on the Code/Text Divide: Hands-On Agent Use Dictates Views on AI"
+     },
+     "detail": {
+      "zh": "Pinboard 創辦人 Maciej Cegłowski 指出當前社會對 AI 評價出現不可調和的斷層：日常使用 AI 輔助編程與資料處理的工程師深信其顛覆性；而僅在純文字領域互動的文科學者多半將其視為侵權與抄襲玩具。親自透過代碼體驗模型反饋，成為劃分技術認知的核心分水嶺。",
+      "en": "Pinboard founder Maciej Cegłowski highlighted a stark cognitive divide: those who employ AI for coding and data manipulation are convinced of its transformative power, whereas text-only users often dismiss it as overhyped copyright violation. Hands-on workflow integration remains the primary driver of technical conviction."
+     },
+     "source": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "tags": [
+      "AI Culture",
+      "Developer Productivity",
+      "Analysis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "美國參議院通過新版高階晶片出口管制法案，眾議院預計週一迅速接棒表決",
+      "en": "US Senate Passes Strict New Chip Export Controls with Rapid House Vote Expected"
+     },
+     "detail": {
+      "zh": "美參議院正式投票通過新一輪晶片出口管制法案，進一步收緊針對先進算力、高頻寬記憶體（HBM）與特定推論伺服器架構的越境銷售規範。眾議院預計於週一審議該法案，預期將直接影響全球硬體供應鏈配置與邊緣 AI 晶片佈局。",
+      "en": "The US Senate passed sweeping new export restrictions targeting advanced AI accelerators, high-bandwidth memory (HBM), and specialized inference hardware. The House is scheduled to vote on the legislation on Monday, posing immediate friction for multi-national datacenter operations and AI hardware procurement."
+     },
+     "source": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "tags": [
+      "Regulation",
+      "Hardware",
+      "Semiconductors",
+      "Policy"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "a16z 合夥人 Martin Casado 打造現實版「西方極樂園」：以 Grokbot 接管實體住家改造",
+      "en": "a16z's Martin Casado Turns Real Estate into AI Sandbox Governed by Autonomous Agents"
+     },
+     "detail": {
+      "zh": "創投 a16z 普通合夥人 Martin Casado 揭露其私人科技實驗，正打造受《西方極樂園》啟發的常駐多 Agent 物理環境。他甚至將住宅系統權限交由 Grokbot 接管，測試自主 AI Agent 在真實實體世界中進行設計、環境協調與即時決策的極限。",
+      "en": "a16z general partner Martin Casado is building an agent-driven persistent sandbox inspired by Westworld. As part of his experiment, he has handed home automation and spatial modifications over to Grokbot, evaluating the limits of autonomous agents operating within physical living environments."
+     },
+     "source": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "tags": [
+      "Venture Capital",
+      "Agents",
+      "Physical AI",
+      "Smart Home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "《沙丘》導演 Denis Villeneuve 明確表態：全片絕不採用任何生成式 AI，捍衛人類原創核心",
+      "en": "'Dune' director Denis Villeneuve affirms zero AI was used in production to preserve authentic human craft."
+     },
+     "source": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    },
+    {
+     "headline": {
+      "zh": "提摩西夏勒梅於 SNL 季終主持尾聲爆粗口呼籲：科技界應正視 AI 侵權並建立安全護欄",
+      "en": "Timothée Chalamet closes SNL with a passionate plea demanding ethical guardrails from the AI industry."
+     },
+     "source": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+     "headline": {
+      "zh": "Hacker News 社群熱烈探討 AI 下一階段發展：共識指向自主代理人可靠度與能源基建瓶頸",
+      "en": "HN community debates the future of AI, highlighting agentic reliability and power grid scaling as decisive bottlenecks."
+     },
+     "source": "https://news.ycombinator.com/item?id=50977135"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-21T07:01+08:00"
+}
