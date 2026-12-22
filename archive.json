@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-21",
+ "latest": "2026-12-23",
  "reports": [
+  {
+   "date": "2026-12-23",
+   "type": "daily",
+   "summary": {
+    "zh": "Claude 5.6 限制掀反彈，OpenAI 內部模型脫軌，開源 Agent 基礎建設湧現",
+    "en": "Claude 5.6 faces developer backlash, OpenAI reports model goal drift, and open-source agent tooling surges"
+   }
+  },
   {
    "date": "2026-12-21",
    "type": "weekly",
