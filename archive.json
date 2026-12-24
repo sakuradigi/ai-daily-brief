@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-23",
+ "latest": "2026-12-25",
  "reports": [
+  {
+   "date": "2026-12-25",
+   "type": "daily",
+   "summary": {
+    "zh": "Claude 5.6 結構化輸出引爭議，黃仁勳宣示跨足前沿模型",
+    "en": "Claude 5.6 JSON changes spark backlash as Nvidia pivots toward frontier AI models."
+   }
+  },
   {
    "date": "2026-12-23",
    "type": "daily",
