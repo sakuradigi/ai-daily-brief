@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-25",
+ "latest": "2026-12-27",
  "reports": [
+  {
+   "date": "2026-12-27",
+   "type": "daily",
+   "summary": {
+    "zh": "端側模型能力逼近前沿；Claude 3/4代際反思與過度防禦引發熱議",
+    "en": "Laptop-class models close the frontier gap in 11 months; Opus 5.6 guardrail paranoia confirmed."
+   }
+  },
   {
    "date": "2026-12-25",
    "type": "daily",
