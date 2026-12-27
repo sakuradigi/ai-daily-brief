@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-27",
+ "latest": "2026-12-28",
  "reports": [
+  {
+   "date": "2026-12-28",
+   "type": "weekly",
+   "summary": {
+    "zh": "Google限制密碼分析引議，晶片管制激辯與EUV份額成焦點",
+    "en": "Google limits cryptanalysis as chip export debate and EUV surge spark tension."
+   }
+  },
   {
    "date": "2026-12-27",
    "type": "daily",

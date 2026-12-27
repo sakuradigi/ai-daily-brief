@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-28",
+ "type": "weekly",
+ "weekly": {
+  "zh": "本週 AI 領域迎來「對齊疲勞」與「地緣管制」的雙重交鋒。回顧過去一週，三大核心趨勢成形：首先，頂尖商業模型（Claude 5.6、Gemini）正因過度安全護欄、甚至禁止密碼分析而遭開發者強烈反彈，促使開源陣營加速發展 Unrefuse、Rogue 等解鎖與反制工具；其次，開源與端側推論迎來突破，INTELLECT-4 等大模型釋出，前沿能力正以 11 個月週期的驚人速度被壓縮至端側；第三，美國加速收緊先進晶片法案，更引發政壇與產業針對台灣地緣安全與供應鏈的劇烈激辯。本週三大焦點：1. Anthropic 釋出 Claude 5.6 卻因過度對齊引發退訂潮；2. 美國晶片法案升溫引發川普警告台海危機；3. Nvidia 晶片消耗全球近一成 EUV 產能，凸顯硬體寡占現狀。",
+  "en": "This week, the AI ecosystem faced a twin storm of alignment fatigue and geopolitical escalation. Three overarching trends defined the week: First, commercial models like Claude 5.6 and Gemini triggered developer backlash over overzealous alignment and cryptographic censorship, sparking community countermeasures such as Rogue and Unrefuse. Second, open-source and edge inference surged forward—highlighted by INTELLECT-4—as Epoch AI noted frontier capabilities trickling to consumer hardware within 11 months. Third, US legislative pressure on chip export controls mounted, sparking intense friction over supply chain security and Taiwan. Top three developments: 1. Anthropic's Claude 5.6 release backfired due to excessive guardrails and data policies; 2. Trump warned congressional Republicans that aggressive chip export curbs could escalate geopolitical conflict around Taiwan; 3. Nvidia chips surged to consume up to 9% of global EUV capacity, underlining hardware centralization."
+ },
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Google 為 Gemini 部署專屬密碼分析防護欄，引發開發者與資安圈廣泛反彈",
+      "en": "Google DeepMind Deploys Cryptanalysis Safeguards for Gemini, Sparking Security Backlash"
+     },
+     "detail": {
+      "zh": "Google DeepMind 宣布針對 Gemini 導入專屬密碼分析安全護欄，限制模型協助破解或弱化密碼學協議的能力。此舉引發密碼學家與資安研究人員批評，認為過度過濾將嚴重阻礙合法防禦測試與自動化漏洞挖掘，延續了近期商業大模型「過度防禦」引發的爭議浪潮。",
+      "en": "Google DeepMind introduced dedicated safeguards to restrict Gemini from analyzing or potentially undermining cryptographic algorithms. The move has drawn immediate criticism from security researchers and cryptographers, who argue that censoring cryptanalysis hobbles legitimate defensive audits and continues the frustrating industry trend of defensive over-alignment."
+     },
+     "source": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "tags": [
+      "Google",
+      "Gemini",
+      "Security",
+      "Cryptography"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "川普警告共和黨議員：高階晶片出口管制法案恐促使台海危機「無可避免」",
+      "en": "Trump Warns Republicans That Chip Export Bill Could Make Conflict Over Taiwan 'Inevitable'"
+     },
+     "detail": {
+      "zh": "美國國會正推進新一輪針對先進 AI 算力的出口管制法案，然而川普透過代表向共和黨議員發出嚴厲警告，宣稱強硬封鎖晶片外銷可能引爆極端地緣衝突，甚至使台海攻擊「無可避免」。此發言為即將表決的晶片管制法案投下巨大變數，直接衝擊全球半導體與先進算力政策走向。",
+      "en": "As the US Congress moves toward voting on stringent new chip export restrictions, Donald Trump warned Republican lawmakers that tightening semiconductor sanctions could trigger extreme geopolitical instability and make an attack on Taiwan inevitable. The warning injects significant uncertainty into upcoming export legislation and global AI compute supply chains."
+     },
+     "source": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "tags": [
+      "Policy",
+      "Hardware",
+      "Semiconductors",
+      "Geopolitics"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Epoch AI 報告：Nvidia 晶片已吃下全球 6%–9% 的 EUV 極紫外光微影產能",
+      "en": "Epoch AI: Nvidia AI Chips Now Consume 6%–9% of Global EUV Lithography Capacity"
+     },
+     "detail": {
+      "zh": "根據 Epoch AI 最新數據分析，Nvidia 前沿 AI 加速晶片佔全球 EUV 曝光機總產能的比例已從 2023 年的 1% 狂飆至現今的 6% 到 9%。這項數據直觀揭示了 AI 算力基礎設施對最先進製程產能的極端壟斷，也意味著硬體產能擴張已成為整個行業不可忽視的實體物理瓶頸。",
+      "en": "A new Epoch AI report reveals that Nvidia's AI accelerator hardware now accounts for 6% to 9% of global EUV lithography capacity, surging from just 1% in 2023. The findings demonstrate the extreme concentration of frontier fabrication capacity swallowed by AI compute, marking silicon manufacturing limits as a critical macro constraint."
+     },
+     "source": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "tags": [
+      "Hardware",
+      "Nvidia",
+      "EUV",
+      "TSMC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "重拾 Git「Dumb 協議」：工程師實作透過靜態網站生成器自託管 Git 倉儲",
+      "en": "Reviving Git's Dumb Protocol: Hosting Public Repos via Static Site Generators"
+     },
+     "detail": {
+      "zh": "工程師 Alex Chan 展示如何擺脫 GitHub，利用 Git 最原始的「Dumb Protocol」將公開程式碼庫直接編譯為靜態檔案並託管於一般靜態空間。使用者依然可透過原生 git clone 抓取，為追求去中心化與不想被大型平台審查綁架的開發者提供了極簡且低成本的開源自管方案。",
+      "en": "Developer Alex Chan documented migrating public GitHub repos to static web hosting by utilizing Git's classic 'dumb protocol', which serves repositories as read-only static files over plain HTTP. The project offers developers an ultra-lightweight, resilient, and platform-independent self-hosting pattern without dynamic server infrastructure."
+     },
+     "source": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+     "tags": [
+      "Git",
+      "OpenSource",
+      "SelfHosting",
+      "Web"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Simon Willison 談 Agent 開發心得：程式碼助理讓工程師對「技術債」容忍度降至冰點",
+      "en": "Simon Willison on Coding Agents: AI Assistant Adoption Slashes Developer Tolerance for Tech Debt"
+     },
+     "detail": {
+      "zh": "Simon Willison 指出，過去累積技術債往往是為了換取交付速度的權衡，但自從導入程式碼 Agent 後，重構函式、補寫測試等清償成本大幅趨近於零，導致工程師對壞味道的容忍度全面歸零。這種典範轉移正在重塑日常軟體工程流程，讓持續重構成為 Agent 時代的預設行為。",
+      "en": "Simon Willison noted that coding agents have fundamentally inverted the economics of technical debt. Because refactoring, splitting classes, and writing unit tests can now be delegated to agents in seconds, developers no longer need to tolerate dirty code, shifting continuous cleanup from an expensive chore to an effortless default."
+     },
+     "source": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "tags": [
+      "CodingAgent",
+      "DevTools",
+      "BestPractices",
+      "SoftwareEngineering"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Armin Ronacher 發表年度回顧：示警資深工程師退出 Agent 生態的認知斷層危機",
+      "en": "Armin Ronacher's Year-End Review: Warning of an Experience Void in Agentic Engineering"
+     },
+     "detail": {
+      "zh": "Flask 創作者 Armin Ronacher 於年終長文深入探討 Agent 工程現狀，特別憂心許多具備豐富系統設計經驗的資深工程師選擇完全拒絕接觸 Agent。他認為這將導致新型 Agent 軟體開發缺乏真正懂得底層可靠度與架構規範的聲音，造成盲目炒作與架構脆弱的惡性循環。",
+      "en": "Flask creator Armin Ronacher published an end-of-year review on agentic engineering, voicing concern that many veteran engineers are opting out of the AI ecosystem. He warns that losing experienced architecture and systems talent leaves agent development without critical guidance, risking fragile architectures built on ungrounded hype."
+     },
+     "source": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "tags": [
+      "AgenticAI",
+      "SoftwareEngineering",
+      "ThoughtLeadership"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Intel 發表 GPU D270：主打專為前沿與演進中 AI 模型打造的軟體相容性",
+      "en": "Intel GPU D270: Software Ready for Evolving Frontier AI Workloads"
+     },
+     "detail": {
+      "zh": "Intel 公布新款資料中心 GPU D270 及其軟體生態進展，強調針對新一代動態注意力機制與長上下文模型提供硬體層級最佳化與即開即用的框架整合。Intel 試圖在 Nvidia 寡占的雲端算力市場中，藉由更透明的軟體棧與性價比爭取中大型模型推論工作負載。",
+      "en": "Intel showcased its GPU D270 accelerator alongside an updated software stack tailored for evolving frontier AI models. Focusing on dynamic attention patterns and expanded framework compatibility, Intel aims to offer a cost-effective, plug-and-play alternative for cloud inference deployments to chip away at Nvidia's data center dominance."
+     },
+     "source": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+     "tags": [
+      "Intel",
+      "Hardware",
+      "GPU",
+      "Inference"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "經濟學者盤點「AI 於 2027 年依然無法做到的 25 件事」引發技術界熱議",
+      "en": "Economist Arnold Kling Lists 25 Things AI Won't Do by 2027, Fueling Capability Debate"
+     },
+     "detail": {
+      "zh": "學者 Arnold Kling 列舉 AI 在 2027 年前仍難以攻克的 25 項任務，聚焦於高責任承擔、實體物理互動以及牽涉深層政治折衝的決策盲區。該論述促使工程社群重新思考目前基於文字與代碼預測的純 LLM 架構在實體世界落地時所面臨的結構性天花板。",
+      "en": "Economist Arnold Kling published a list of 25 capabilities AI will fail to achieve by 2027, focusing on physical manipulation, deep social nuance, and legally accountable leadership. The post sparked lively debate among engineers questioning whether scaling current transformer architectures can bridge fundamental grounding limits."
+     },
+     "source": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+     "tags": [
+      "AIResearch",
+      "Benchmarking",
+      "LLMLimits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "美國擬推新法案要求下載特定開源 AI 模型需實施「實名身分驗證」",
+      "en": "US Bill Proposes Mandatory Identity Verification to Download High-Risk AI Models"
+     },
+     "detail": {
+      "zh": "美國最新提出的立法草案引發開源圈高度戒備，該法案擬強制託管平台對下載超過特定運算門檻或具備潛在威脅的 AI 權重使用者實施身分審查（KYC）。開源倡議團體警告，此舉將徹底摧毀開放科學研究環境，並使去中心化 AI 創新遭受致命打擊。",
+      "en": "A proposed US bill would mandate identity verification checks for users downloading certain frontier or dual-use open AI model weights. Open-source advocates and developers strongly warn that introducing KYC mechanisms to model hubs would severely stifle open-source research and global software innovation."
+     },
+     "source": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "tags": [
+      "Policy",
+      "OpenSource",
+      "Regulation",
+      "Identity"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "AI 基礎設施資本支出爆棚：AI 債券違約保險成本飆升至歷史新高",
+      "en": "Cost of Insuring AI Debt Surges to Record Highs Amid Capex Bubble Concerns"
+     },
+     "detail": {
+      "zh": "據金融時報報導，針對 AI 超級資料中心與算力基建發行之企業債務的信用違約交換（CDS）成本已攀升至歷史新高。金融市場開始對科技巨頭無休止的資本支出與過度延遲的貨幣化回收產生疑慮，資本鏈緊縮可能衝擊中長期 GPU 採購節奏。",
+      "en": "The cost of insuring debt tied to massive AI infrastructure projects has surged to record levels, the Financial Times reports. Rising credit default swap prices signal growing investor anxiety over ballooning data center capital expenditures and unproven near-term returns across hyperscaler balance sheets."
+     },
+     "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "tags": [
+      "Finance",
+      "DataCenter",
+      "Infrastructure",
+      "Capex"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "日本 2026 年度流行語出爐，「Gyurareru」（因 AI 失去工作）獲選凸顯職場焦慮",
+      "en": "Japan's 2026 Word of the Year is 'Gyurareru', Describing Job Loss to AI Automation"
+     },
+     "source": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+     "headline": {
+      "zh": "亞太地區多國遭遇疑似 AI 輔助發動的重大金融支付系統與資料庫網路滲透",
+      "en": "Asia-Pacific Region on High Cyber Alert Following Coordinated AI-Assisted Attacks"
+     },
+     "source": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+     "headline": {
+      "zh": "北韓駭客結合生成式 AI 工具與高擬真社交工程，被揭露曾滲透加密交易所員工筆電",
+      "en": "North Korean Hackers Leverage Generative AI and Tailored Social Engineering to Target Crypto Staff"
+     },
+     "source": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "headline": {
+      "zh": "外媒關注 Google 封鎖 Gemini 密碼分析功能，評論稱過度護欄將加劇商業模型實用性爭議",
+      "en": "TechCrunch Analysis: Google Gemini's Crypto Guardrails Highlight Fraught Tradeoff in Safety Alignment"
+     },
+     "source": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-28T07:01+08:00"
+}
