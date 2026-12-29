@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-28",
+ "latest": "2026-12-30",
  "reports": [
+  {
+   "date": "2026-12-30",
+   "type": "daily",
+   "summary": {
+    "zh": "Anthropic 隱私風暴發酵；FastAPI 整合 MCP；Mistral 驚傳金鑰洩漏",
+    "en": "Anthropic privacy backlash peaks; FastAPI adds native MCP support; Mistral urges key rotation"
+   }
+  },
   {
    "date": "2026-12-28",
    "type": "weekly",

@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-30",
+ "type": "daily",
+ "sections": [
+  {
+   "id": "headlines",
+   "title": {
+    "zh": "今日頭條",
+    "en": "Top Stories"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Claude Desktop 遭爆暗藏「木馬」硬體掃描模組，Anthropic 火速下架避險",
+      "en": "Anthropic pulls hidden 'Umber Finch' PC hardware inspector from Claude Desktop amid spyware outrage"
+     },
+     "detail": {
+      "zh": "社群開發者逆向發現 Claude Desktop 內含名為 Umber Finch 的模組，會對使用者電腦靜默執行高達 153 項本機系統查詢，引發宛如木馬後門的資安撻伐。Anthropic 官方隨後承認並緊急移除該反詐騙測試模組，但其深度指紋收集行為已嚴重打擊開發者社群對該平臺的信任。",
+      "en": "Developers discovered an undocumented module dubbed 'Umber Finch' in Claude Desktop that performed 153 silent native system queries on local machines, sparking severe spyware accusations. Anthropic officially issued a patch to disable the test, but the heavy-handed fingerprinting has severely damaged developer trust."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "Security",
+      "Privacy"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "FastAPI 正式原生支援 MCP，大幅簡化 Agent 工具鏈開發",
+      "en": "FastAPI adds official support for Anthropic's Model Context Protocol (MCP)"
+     },
+     "detail": {
+      "zh": "現代 Python 後端核心框架 FastAPI 正式透過 FastMCP 提供 MCP 整合教學與支援。開發者現在能直接將既有的 API 端點與資料驗證模型轉換為標準化 MCP 工具，讓各種 LLM Agent 實現開箱即用的跨系統呼叫，顯著降低 Agent 基礎架構建置門檻。",
+      "en": "FastAPI now officially documents and supports the Model Context Protocol (MCP) powered by FastMCP. Python backend developers can now expose their API endpoints and Pydantic models directly as standardized MCP tools for LLM agents with minimal boilerplate."
+     },
+     "source": "https://fastapi.tiangolo.com/tutorial/mcp/",
+     "tags": [
+      "FastAPI",
+      "MCP",
+      "Python",
+      "Tooling"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Mistral AI 驚傳沙盒外洩事件，官方緊急呼籲開發者輪換 API 憑證",
+      "en": "Mistral AI reports breach in Vibe Sandbox, urges developers to rotate credentials"
+     },
+     "detail": {
+      "zh": "Mistral AI 披露其 Vibe Sandbox 服務遭遇安全漏洞入侵，可能波及部分存取憑據與環境變數。官方強烈建議所有受影響使用者立即輪換 API key 與關聯金鑰，提醒仰賴開源託管沙盒的團隊強化基礎設施邊界防禦。",
+      "en": "Mistral AI disclosed a security breach affecting its Vibe Sandbox environment, warning that exposed instances could compromise active credentials. The company urged affected developers to immediately rotate their API keys and audit pipeline access."
+     },
+     "source": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "tags": [
+      "MistralAI",
+      "Security",
+      "DevOps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opensource",
+   "title": {
+    "zh": "開源與工具",
+    "en": "Open Source & Tools"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Marlin-4B 開源：2.6GB 輕量架構在 115 T/s 推論下超越 Mistral 24B",
+      "en": "Marlin-4B released: 2.6 GB model outperforming Mistral 24B at 115 tok/s"
+     },
+     "detail": {
+      "zh": "開源社群釋出極致壓縮模型 Marlin-4B，模型權重僅 2.6 GB，卻在多項基準評測中超越 Gemma 12B 與 Mistral 24B。該專案實現單卡 115 T/s 的極高吞吐，專為邊緣端設備與本地高併發服務量身打造。",
+      "en": "SimeronAI released Marlin-4B, a 2.6 GB open-weight model delivering 115 tokens/second while outperforming larger baselines like Mistral 24B and Gemma 12B, making it an ideal choice for consumer-grade local inference."
+     },
+     "source": "https://github.com/simeronAI/marlin",
+     "tags": [
+      "LLM",
+      "OpenSource",
+      "EdgeAI",
+      "Inference"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Kanti TTS：僅 254KB 的超輕量 CPU 純端開源神經語音合成模型",
+      "en": "Kanti TTS: A tiny 254KB CPU-only open-source neural TTS engine"
+     },
+     "detail": {
+      "zh": "開發者社群推出極簡神經 TTS 引擎 Kanti，模型總體積僅 254KB，完全無需 GPU 加速即可在低階 CPU 上流暢運行即時語音生成。極度適合物聯網裝置、輕量桌面應用與離線嵌入式場景導入。",
+      "en": "Kanti TTS introduces an open-source neural text-to-speech model weighing just 254KB that runs entirely on standard CPUs without GPU dependencies, targeted at low-resource IoT and offline embedded applications."
+     },
+     "source": "https://kantiai.com/",
+     "tags": [
+      "TTS",
+      "Audio",
+      "OpenSource",
+      "Edge"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Meta 開源 Stem Fission：新一代音訊分離與混音拆解模型",
+      "en": "Meta Research open-sources Stem Fission for advanced audio source separation"
+     },
+     "detail": {
+      "zh": "Meta Research 發布開源音樂聲軌分離模型 Stem Fission，能高保真地從完整音訊中分離人聲、鼓組、貝斯等獨立軌道。該開源專案提供了完整的權重與推論腳本，有利於音訊處理管線與多媒體內容創作應用開發。",
+      "en": "Meta Research released Stem Fission, a new open-source music source separation model capable of decomposing full mixes into clean individual stems, offering complete weights and inference pipelines for audio developers."
+     },
+     "source": "https://github.com/facebookresearch/stem-fission",
+     "tags": [
+      "Meta",
+      "Audio",
+      "OpenSource",
+      "StemSeparation"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "Umber-Finch-check：檢測本機是否曾遭 Claude Desktop 靜默指紋掃描的開源腳本",
+      "en": "Umber-Finch-check: Open-source tool detects Claude Desktop telemetry traces"
+     },
+     "detail": {
+      "zh": "針對 Anthropic 隱藏探測模組事件，社群迅速開源 Umber-Finch-check 檢測工具。該工具能排查本機暫存與日誌紀錄，協助工程師確認自身設備環境先前是否已被回傳至 Anthropic 伺服器。",
+      "en": "In response to Anthropic's controversial telemetry module, an open-source audit tool was released to let users verify if Claude Desktop executed the undocumented Umber Finch system queries on their machines."
+     },
+     "source": "https://github.com/LayoutXML/Umber-Finch-check",
+     "tags": [
+      "Tool",
+      "Security",
+      "Anthropic",
+      "Audit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": {
+    "zh": "產品與應用",
+    "en": "Products & Applications"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Inference Cooperative 上線：以去中心化算力協作重塑開源模型推論",
+      "en": "Inference Cooperative launches collaborative decentralized LLM hosting"
+     },
+     "detail": {
+      "zh": "Inference Cooperative 推出開源社群共建的推論共享平台，藉由分散式節點分攤邊際算力成本，向開發者提供高性價比、無 vendor lock-in 的開源模型 API 端點，直接挑戰傳統昂貴的雲端集中式託管。",
+      "en": "Inference Cooperative launched a community-driven decentralized inference network, aggregating distributed GPU compute to offer high-throughput, low-cost API endpoints for open-weight models without platform lock-in."
+     },
+     "source": "https://inference.coop/",
+     "tags": [
+      "Inference",
+      "Cloud",
+      "Decentralized",
+      "API"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "反諷還是未來？SomebodyGPT 推出「真人取代 AI」對話服務引發社群熱議",
+      "en": "SomebodyGPT launches novel 'Humans Replace AI' interaction experiment"
+     },
+     "detail": {
+      "zh": "SomebodyGPT 反其道而行，將所有使用者 Prompt 即時分派給背後的真人進行回覆。該實驗性產品既幽默嘲諷了當前 AI 幻覺與合成資料氾濫的困境，也引發開發者對人機介面與資料真實性的廣泛思辨。",
+      "en": "SomebodyGPT debuted an inverted conversational service where live human operators process user prompts instead of neural models, highlighting human verification value amid generative AI fatigue."
+     },
+     "source": "https://somebodygpt.com/",
+     "tags": [
+      "Product",
+      "Experiment",
+      "AIHype"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "zh": "模型與研究",
+    "en": "Models & Research"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "DSparse：基於平行投機解碼的長文本注意力 KV 檢索加速方案",
+      "en": "DSparse: Long-context KV retrieval for parallel speculative decoding"
+     },
+     "detail": {
+      "zh": "論文指出在長文本情境下，平行投機草稿模型（Drafter）受限於龐大的歷史 KV 緩存負擔。DSparse 發現特定注意力頭對後續 token 的關聯性極高，藉此實現高命中率的局部稀疏檢索，在大幅壓縮顯存開銷的同時保證投機解碼的加速倍率。",
+      "en": "ArXiv paper DSparse introduces a selective KV-cache retrieval mechanism for parallel speculative decoders in long-context regimes, identifying key attention heads to preserve generation speed while eliminating full-cache GPU overhead."
+     },
+     "source": "https://arxiv.org/abs/2612.45354v1",
+     "tags": [
+      "arXiv",
+      "SpeculativeDecoding",
+      "KVcache",
+      "LLMOptimization"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "FastRSI：無需冷重啟的生產環境推論引擎閉環遞迴自優化架構",
+      "en": "FastRSI: Fast recursive self-improvement for production inference engines"
+     },
+     "detail": {
+      "zh": "針對修改排程器或 CUDA kernel 測試需耗費數分鐘冷啟動並重新加載權重的痛點，FastRSI 提出非侵入式閉環優化方案。透過在 unmodified 生產引擎外層建立排程模型，讓 Coding Agent 能無縫評估底層 kernel 效能並完成自優化，顯著釋放 GPU 閒置算力。",
+      "en": "FastRSI introduces a non-intrusive optimization architecture for production serving engines, allowing autonomous agents to iterate on schedulers and CUDA kernels without cold engine restarts and weight reloads."
+     },
+     "source": "https://arxiv.org/abs/2612.45300v1",
+     "tags": [
+      "arXiv",
+      "Inference",
+      "CUDA",
+      "Performance"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "MXpand(4,6)：在次世代 GPU 上兼顧低位元吞吐與權重精度的微縮格式",
+      "en": "MXpand(4,6): Expanding microscaling formats for low-precision serving"
+     },
+     "detail": {
+      "zh": "AMD MI355X 等新硬體對低精度運算提供了頂級吞吐，但純 4-bit 權重易造成模型表現衰減。MXpand(4,6) 透過擴展 codebook 組合，在維持原生硬體極速執行的同時大幅降低量化損失，為萬億規模模型的 Serving 成本優化提供關鍵參考。",
+      "en": "Researchers introduced MXpand(4,6), a novel weight format optimized for upcoming accelerators like AMD Instinct MI355X, expanding low-precision representation capacity without sacrificing native computational throughput."
+     },
+     "source": "https://arxiv.org/abs/2612.45276v1",
+     "tags": [
+      "arXiv",
+      "Quantization",
+      "Hardware",
+      "Serving"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": {
+    "zh": "產業與政策",
+    "en": "Industry & Policy"
+   },
+   "items": [
+    {
+     "headline": {
+      "zh": "Sony 變更 PlayStation 隱私條款：強制納入用戶數據訓練 AI 且無法 Opt-out",
+      "en": "Sony updates PlayStation privacy policy to mandate AI training without opt-out"
+     },
+     "detail": {
+      "zh": "Sony 悄悄修訂了 PlayStation 帳號隱私政策，授權其自動收集用戶遊玩與個人資料進行 AI 系統訓練，且完全未提供拒絕機制（Opt-out）。此舉引發遊戲與科技社群強烈反彈，也突顯消費終端硬體在生成式 AI 資料爭奪戰中的法規灰色地帶。",
+      "en": "Sony updated its PlayStation privacy policy to permit AI training across all user data collected through console accounts without providing an opt-out toggle, triggering global privacy criticisms over platform rights."
+     },
+     "source": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+     "tags": [
+      "Sony",
+      "Privacy",
+      "DataPolicy",
+      "Gaming"
+     ]
+    },
+    {
+     "headline": {
+      "zh": "川普放行新晶片出口管制法案生效，但公開抨擊法案損害美中關係",
+      "en": "Trump allows strict AI chip export control bill to pass despite vocal opposition"
+     },
+     "detail": {
+      "zh": "美國總統川普雖未正式簽署更嚴苛的先進 AI 晶片出口管制法案，但選擇任由其自動生效成為法律。他在社群發文抨擊該法案思維錯誤，但立法確立後將進一步緊縮對高階 AI 算力晶片輸往海外的合規審查標準。",
+      "en": "President Donald Trump declined to sign the new AI chip export control bill but allowed it to pass into law automatically, solidifying heightened restrictions on frontier AI hardware despite political friction."
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "tags": [
+      "Regulation",
+      "Hardware",
+      "Chips",
+      "Geopolitics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quickbits",
+   "title": {
+    "zh": "一句話快訊",
+    "en": "Quick Bits"
+   },
+   "style": "flash",
+   "items": [
+    {
+     "headline": {
+      "zh": "極客熱帖：深入剖析 DeepSeek 底層工程師的思維架構與優化哲學",
+      "en": "Inside the engineering mindset and architectural philosophy behind DeepSeek's efficiency"
+     },
+     "source": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+     "headline": {
+      "zh": "神經網路在任天堂《超級瑪利歐兄弟》中透過任意程式碼執行（ACE）成功運行",
+      "en": "Researchers execute neural network computation inside Super Mario Bros via NES ACE"
+     },
+     "source": "https://echo.ls/smb1-ace/"
+    },
+    {
+     "headline": {
+      "zh": "小鵬汽車 CEO 何小鵬預測：人形機器人業務在 3-4 年內利潤將超越汽車本業",
+      "en": "XPeng CEO projects humanoid robots will become more profitable than EV manufacturing within 4 years"
+     },
+     "source": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+     "headline": {
+      "zh": "外洩錄音曝 Meta AI 負責人 Alexandr Wang 發表爭議言論，稱人類能力終將落後 AI",
+      "en": "Leaked audio captures Meta AI chief Alexandr Wang bluntly predicting AI will displace all human labor"
+     },
+     "source": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    }
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash",
+ "generated_at": "2026-12-30T07:01+08:00"
+}
