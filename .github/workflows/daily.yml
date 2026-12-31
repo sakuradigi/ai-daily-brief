@@ -59,7 +59,7 @@ jobs:
         env:
           PROVIDER: gemini,claude          # 主用 Gemini（免費），失敗自動退到 Claude（付費、穩定）
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}       # 留空即用腳本內現行 flash 候選
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}       # 留空即用腳本內候選（首選 gemini-4-helium，其後 flash）
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}        # 留空預設 claude-haiku-4-5
         run: python scripts/generate_report.py
