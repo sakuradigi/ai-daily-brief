@@ -1,6 +1,14 @@
 {
- "latest": "2026-12-30",
+ "latest": "2027-01-01",
  "reports": [
+  {
+   "date": "2027-01-01",
+   "type": "daily",
+   "summary": {
+    "zh": "Claude 審查引爆爭議，開源 2.66T 大模型與推論優化登場",
+    "en": "Claude censorship spark backlashes; River-1-Base 2.66T weights and inference advances drop"
+   }
+  },
   {
    "date": "2026-12-30",
    "type": "daily",
